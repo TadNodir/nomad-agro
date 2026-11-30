@@ -22,8 +22,8 @@ export default function Navbar() {
   const pathname = usePathname()
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
-  // Set after a product is picked, so the hover dropdown closes even though the mouse
-  // is still over it; cleared when the mouse leaves the Catalog item.
+  // Set after Catalog or a product is clicked, so the hover dropdown closes even though the
+  // mouse is still over it; cleared when the mouse leaves the Catalog item.
   const [catalogMenuClosed, setCatalogMenuClosed] = useState(false)
   // Entrance animation starts after mount: `initial={false}` skips mount animations,
   // and a hidden `initial` would render inline opacity:0 into the static HTML.
@@ -111,6 +111,16 @@ export default function Navbar() {
                         : 'text-bark hover:text-soil hover:bg-parchment'
                     )}
                     aria-current={isActive ? 'page' : undefined}
+                    onClick={
+                      key === 'catalog'
+                        ? (e) => {
+                            // Clicking Catalog itself also closes its dropdown (mouse and focus are
+                            // still on the item, so CSS hover/focus-within would keep it open).
+                            setCatalogMenuClosed(true)
+                            e.currentTarget.blur()
+                          }
+                        : undefined
+                    }
                   >
                     {t(key as 'home' | 'about' | 'reviews' | 'catalog' | 'contact')}
                     {key === 'catalog' && <ChevronDown className="inline w-3.5 h-3.5 ml-1 -mt-0.5" aria-hidden="true" />}
