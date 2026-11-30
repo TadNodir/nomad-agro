@@ -201,6 +201,8 @@ export default async function ProductGroupPage({ params }: { params: Params }) {
           <div>
             <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('originTitle')}</h2>
             <p className="text-bark text-base leading-relaxed mb-10">{t('origin')}</p>
+            <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('harvestTitle')}</h2>
+            <p className="text-bark text-base leading-relaxed mb-10">{t('harvest')}</p>
             <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('packTitle')}</h2>
             <p className="text-bark text-base leading-relaxed">{tShared('packText')}</p>
           </div>

@@ -464,7 +464,7 @@
       "qualityText": "Nomad Agro ISO 22000:2018 boʻyicha sertifikatlangan oziq-ovqat xavfsizligi boshqaruv tizimi va HACCP asosida ishlaydi. Korxona FDA (AQSH) roʻyxatidan oʻtgan, kompaniya Xitoyga tasdiqlangan eksportchilar roʻyxatiga kiritilgan. Har bir partiya joʻnatishdan oldin nav, tozalik va namlik boʻyicha tekshiriladi.",
       "isoLink": "ISO 22000:2018 sertifikati (PDF)",
       "shippingTitle": "Yetkazib berish va hujjatlar",
-      "shippingText": "Biz mahsulotni katta hajmda Yevropa, Buyuk Britaniya, AQSH, Rossiya, Ozarbayjon, Belarus, Xitoy va Gruziyadagi importchilarga yetkazib beramiz. Har bir partiya fitosanitariya sertifikati bilan joʻnatiladi; eksport hujjatlari va logistikani oʻzimiz tashkil qilamiz.",
+      "shippingText": "Biz mahsulotni katta hajmda Yevropa, Buyuk Britaniya, AQSH, Rossiya, Ozarbayjon, Belarus, Xitoy va Gruziyadagi importchilarga yetkazib beramiz. Har bir partiya fitosanitariya sertifikati bilan joʻnatiladi; eksport hujjatlari va logistikani oʻzimiz tashkil qilamiz. Odatda buyurtma tasdiqlangandan keyin 7–15 kun ichida joʻnatiladi: muddat assortiment, qadoqlash va hajmga bogʻliq.",
       "faqTitle": "Koʻp beriladigan savollar",
       "faq": [
         {
@@ -486,7 +486,8 @@
       "originTitle": "Qayerda yetishtiriladi",
       "processTitle": "Qanday qayta ishlaymiz",
       "packTitle": "Qadoqlash va xususiy brend",
-      "packText": "5 yoki 10 kg li qutilar, shuningdek 500 g va 1 kg li qadoqlar, jumladan sizning brendingiz ostida (private label)."
+      "packText": "5 yoki 10 kg li qutilar, shuningdek 500 g va 1 kg li qadoqlar, jumladan sizning brendingiz ostida (private label).",
+      "harvestTitle": "Hosil va saqlash muddati"
     },
     "groups": {
       "raisins": {
@@ -518,7 +519,8 @@
           "Moy bilan sayqallash",
           "Metall detektori va rentgen (X-ray) nazorati",
           "Qadoqlash"
-        ]
+        ],
+        "harvest": "Uzum avgustdan oktyabrgacha teriladi va quritiladi, shuning uchun yangi hosil mayizi kuzda paydo boʻladi. Sultana va qora mayiz 12 oy, oltin mayiz 24 oy saqlanadi, agar harorat toʻgʻri boʻlsa: oltin mayiz 0 dan +5 °C gacha, soyaki +10 dan +16 °C gacha, sultana +10 dan +18 °C gacha."
       },
       "apricots": {
         "title": "Quritilgan oʻrik ulgurji, Oʻzbekistondan | Nomad Agro",
@@ -542,7 +544,8 @@
           "Fotoseparator orqali saralash",
           "Magnit separatsiyasi va metall detektori",
           "Tortish va qadoqlash"
-        ]
+        ],
+        "harvest": "Oʻrik iyun–iyul oylarida terib quritiladi, shuning uchun quritilgan oʻrik yilimizning birinchi yangi hosilidir. U +5 dan +16 °C gacha haroratda 12 oy saqlanadi; +20 °C dan yuqori haroratda saqlash mumkin emas."
       },
       "prunes": {
         "title": "Quritilgan olxoʻri ulgurji, Oʻzbekistondan | Nomad Agro",
@@ -567,7 +570,8 @@
           "Yaltiratish",
           "Metall detektori",
           "Qadoqlash"
-        ]
+        ],
+        "harvest": "Olxoʻri avgust–sentyabr oylarida terib quritiladi. Quritilgan olxoʻri 0 dan +5 °C gacha haroratda, qorongʻi joyda 12 oy saqlanadi."
       },
       "walnuts": {
         "title": "Yongʻoq magʻzi ulgurji, Oʻzbekistondan | Nomad Agro",
@@ -594,7 +598,8 @@
           "Changdan tozalash",
           "Rentgen (X-ray) nazorati",
           "Qadoqlash"
-        ]
+        ],
+        "harvest": "Yongʻoq sentyabr–oktyabr oylarida teriladi va yangi hosilni kelishi bilanoq qayta ishlashni boshlaymiz. Saqlash shartlariga rioya qilinsa, magʻiz 12 oy saqlanadi."
       },
       "peanuts": {
         "title": "Yeryongʻoq ulgurji, Oʻzbekistondan | Nomad Agro",
@@ -618,7 +623,8 @@
           "Qoʻlda nazorat",
           "Metall detektori",
           "Qadoqlash"
-        ]
+        ],
+        "harvest": "Yeryongʻoq sentyabr–oktyabr oylarida yigʻib olinadi. Saqlash shartlariga rioya qilinsa, poʻchoqli yeryongʻoq va magʻiz 12 oy saqlanadi."
       }
     }
   }

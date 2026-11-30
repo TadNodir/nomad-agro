@@ -464,7 +464,7 @@
       "qualityText": "Nomad Agro works under an ISO 22000:2018 certified food safety management system and HACCP. The facility is FDA registered, and the company is an approved exporter to China by China Customs. Every batch is inspected for grade, cleanliness and moisture before shipment.",
       "isoLink": "View the ISO 22000:2018 certificate (PDF)",
       "shippingTitle": "Shipping and documents",
-      "shippingText": "We ship in bulk to importers in Europe, the United Kingdom, the United States, Russia, Azerbaijan, Belarus, China and Georgia. Each shipment comes with a phytosanitary certificate, and we handle export documentation and logistics coordination.",
+      "shippingText": "We ship in bulk to importers in Europe, the United Kingdom, the United States, Russia, Azerbaijan, Belarus, China and Georgia. Each shipment comes with a phytosanitary certificate, and we handle export documentation and logistics coordination. Most orders leave our warehouse 7 to 15 days after confirmation; the exact time depends on the products, the packing and the volume.",
       "faqTitle": "Frequently asked questions",
       "faq": [
         {
@@ -486,7 +486,8 @@
       "originTitle": "Where it is grown",
       "processTitle": "How we process it",
       "packTitle": "Packaging and private label",
-      "packText": "Bulk cartons of 5 or 10 kg, and retail packs of 500 g and 1 kg, including under your own brand (private label)."
+      "packText": "Bulk cartons of 5 or 10 kg, and retail packs of 500 g and 1 kg, including under your own brand (private label).",
+      "harvestTitle": "Harvest and shelf life"
     },
     "groups": {
       "raisins": {
@@ -518,7 +519,8 @@
           "Oil polishing",
           "Metal detection and X-ray inspection",
           "Packing"
-        ]
+        ],
+        "harvest": "Grapes are picked and dried between August and October, so new-crop raisins arrive in autumn. Sultana and black raisins keep for 12 months and golden raisins for 24 months, provided the temperature is right: golden at 0 to +5 °C, Soyaki at +10 to +16 °C, sultana at +10 to +18 °C."
       },
       "apricots": {
         "title": "Bulk Dried Apricots Wholesale – Uzbekistan | Nomad Agro",
@@ -542,7 +544,8 @@
           "Optical sorting",
           "Magnetic separation and metal detection",
           "Weighing and packing"
-        ]
+        ],
+        "harvest": "Apricots are picked and dried in June and July, which makes them the first new crop of our year. They keep for 12 months at +5 to +16 °C and should never be stored above +20 °C."
       },
       "prunes": {
         "title": "Bulk Prunes Wholesale from Uzbekistan | Nomad Agro",
@@ -567,7 +570,8 @@
           "Glazing",
           "Metal detection",
           "Packing"
-        ]
+        ],
+        "harvest": "Plums are picked and dried in August and September. Prunes keep for 12 months at 0 to +5 °C, away from light."
       },
       "walnuts": {
         "title": "Walnut Kernels Wholesale from Uzbekistan | Nomad Agro",
@@ -594,7 +598,8 @@
           "Dust removal",
           "X-ray inspection",
           "Packing"
-        ]
+        ],
+        "harvest": "Walnuts are harvested in September and October, and we start processing the new crop as soon as it comes in. Kernels keep for 12 months when stored correctly."
       },
       "peanuts": {
         "title": "Peanut Kernels Wholesale from Uzbekistan | Nomad Agro",
@@ -618,7 +623,8 @@
           "Manual inspection",
           "Metal detection",
           "Packing"
-        ]
+        ],
+        "harvest": "Peanuts are harvested in September and October. In-shell peanuts and kernels keep for 12 months when stored correctly."
       }
     }
   }
