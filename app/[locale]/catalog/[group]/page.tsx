@@ -195,8 +195,28 @@ export default async function ProductGroupPage({ params }: { params: Params }) {
         <p className="text-bark text-sm leading-relaxed max-w-3xl mt-2">{tShared('priceNote')}</p>
       </Section>
 
+      {/* Origin, processing and packaging: the company's own answers (30 Nov 2026). */}
+      <Section background="white">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <div>
+            <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('originTitle')}</h2>
+            <p className="text-bark text-base leading-relaxed mb-10">{t('origin')}</p>
+            <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('packTitle')}</h2>
+            <p className="text-bark text-base leading-relaxed">{tShared('packText')}</p>
+          </div>
+          <div>
+            <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('processTitle')}</h2>
+            <ol className="list-decimal pl-5 space-y-1.5 text-bark text-base leading-relaxed marker:text-brand-green marker:font-semibold">
+              {(t.raw('process') as string[]).map((step) => (
+                <li key={step}>{step}</li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </Section>
+
       {page.hasExtra && (
-        <Section background="white" narrow>
+        <Section background="cream" narrow>
           <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{t('extra.title')}</h2>
           <p className="text-bark text-base leading-relaxed">{t('extra.text')}</p>
         </Section>

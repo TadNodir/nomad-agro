@@ -9,7 +9,7 @@ export const SITE = {
   description:
     'Nomad Agro exports dried fruits and nuts from the foothill regions of Uzbekistan for B2B wholesale buyers worldwide.',
   address: {
-    postalCode: '100077',
+    postalCode: '100170',
     street: 'Sayram Street, Passage 7, House 52',
     locality: 'Tashkent',
     country: 'Uzbekistan',

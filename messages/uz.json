@@ -267,7 +267,7 @@
     "allEmails": "Barcha elektron pochta manzillari",
     "allPhones": "Barcha telefon raqamlari",
     "address": "Manzil",
-    "addressValue": "100077, Oʻzbekiston, Toshkent shahri, Sayram koʻchasi, 7-tor koʻcha, 52-uy",
+    "addressValue": "100170, Oʻzbekiston, Toshkent shahri, Sayram koʻchasi, 7-tor koʻcha, 52-uy",
     "company": "\"NOMAD AGRO\" MChJ",
     "form": {
       "title": "Soʻrov yuborish",
@@ -295,7 +295,7 @@
     "nav": "Navigatsiya",
     "contactUs": "Aloqa",
     "company": "\"NOMAD AGRO\" MChJ",
-    "address": "100077, Toshkent shahri,\nSayram koʻchasi, 7-tor koʻcha, 52-uy, Oʻzbekiston",
+    "address": "100170, Toshkent shahri,\nSayram koʻchasi, 7-tor koʻcha, 52-uy, Oʻzbekiston",
     "copyright": "© {year} \"NOMAD AGRO\" MChJ. Barcha huquqlar himoyalangan.",
     "noPrice": "Narxlar koʻrsatilmaydi — joriy narxlar uchun biz bilan bogʻlaning.",
     "privacyNote": "B2B Ulgurji Eksportchi · Toshkent, Oʻzbekiston",
@@ -384,7 +384,7 @@
       {
         "title": "Biz kimmiz",
         "body": [
-          "Ushbu sayt “NOMAD AGRO” MChJga tegishli: 100077, Oʻzbekiston, Toshkent shahri, Sayram koʻchasi, 7-tor koʻcha, 52-uy (STIR 307 699 304). Maxfiylik boʻyicha savollar uchun info@nomadagro.uz manziliga yozing."
+          "Ushbu sayt “NOMAD AGRO” MChJga tegishli: 100170, Oʻzbekiston, Toshkent shahri, Sayram koʻchasi, 7-tor koʻcha, 52-uy (STIR 307 699 304). Maxfiylik boʻyicha savollar uchun info@nomadagro.uz manziliga yozing."
         ]
       },
       {
@@ -469,7 +469,7 @@
       "faq": [
         {
           "question": "Mahsulotlaringiz qayerda yetishtiriladi?",
-          "answer": "Oʻzbekistonning togʻ etaklaridagi hududlarida — Fargʻona vodiysi, Surxondaryo va Samarqand viloyatida."
+          "answer": "Oʻzbekistonning bir nechta viloyatlarida: Samarqand, Qashqadaryo, Surxondaryo, Jizzax va Toshkent viloyatlarida, shuningdek Fargʻona vodiysida (Fargʻona, Namangan va Andijon viloyatlari). Har bir mahsulot sahifasida uning hududlari koʻrsatilgan."
         },
         {
           "question": "Qaysi davlatlarga eksport qilasiz?",
@@ -482,7 +482,11 @@
       ],
       "related": "Boshqa mahsulotlar",
       "backToCatalog": "Toʻliq katalog",
-      "about": "Kompaniya haqida"
+      "about": "Kompaniya haqida",
+      "originTitle": "Qayerda yetishtiriladi",
+      "processTitle": "Qanday qayta ishlaymiz",
+      "packTitle": "Qadoqlash va xususiy brend",
+      "packText": "5 yoki 10 kg li qutilar, shuningdek 500 g va 1 kg li qadoqlar, jumladan sizning brendingiz ostida (private label)."
     },
     "groups": {
       "raisins": {
@@ -492,14 +496,28 @@
         "intro": "Nomad Agro Oʻzbekistondan mayizni katta hajmda eksport qiladi. Assortimentda 13 nav va kalibr bor: oltin mayiz, sultana, quyoshda quritilgan qora mayiz va soyaki — sanoat navidan oliy navgacha. Mayiz importchilar, ulgurji kompaniyalar va oziq-ovqat ishlab chiqaruvchilar uchun 5 yoki 10 kg qutilarga qadoqlanadi.",
         "specNote": "Begona aralashmalar: barcha navlarda yoʻq.",
         "extra": {
-          "title": "Mayiz, sultana va oltin mayiz: farqi nimada?",
-          "text": "Bularning barchasi quritilgan uzum, nomlar esa bozorga qarab farq qiladi. Buyuk Britaniyada och rangli urugʻsiz mayiz odatda sultana deb ataladi, AQSHda shunga oʻxshash mahsulot oltin mayiz nomi bilan sotiladi. Bizning assortimentda oltin mayiz — och rangli nav; sultana, qora mayiz va soyaki — toʻqroq navlar. Har birining navi va kalibri yuqoridagi jadvalda keltirilgan."
+          "title": "Mayiz va sultana: sultana, oltin, qora va soyaki farqi",
+          "text": "Mayiz — har qanday quritilgan uzumning umumiy nomi; quyidagi nomlar qaysi uzum ekanini va u qanday quritilganini bildiradi. Sultana — urugʻsiz uzum navi, quyoshda oltingugurtsiz quritiladi, shuning uchun jigarrang boʻladi. Oltin mayiz — oʻsha sultana, lekin quyoshda qoraymasligi uchun oltingugurt dioksidi (SO2) bilan ishlov berilgan: sulfitlangan sultana (Golden Sultana). Qora mayiz — boshqa, toʻq rangli uzum navi; unga oltingugurt bilan ishlov berilmaydi, bunga ehtiyoj yoʻq. Soyaki — elita quritish usuli: uzum quyoshda yotmaydi, oltingugurt ham, ishqor ham ishlatilmaydi, u soyada, havo aylanib turadigan joyda sekin quritiladi."
         },
         "faq": [
           {
             "question": "Nomad Agro qaysi mayiz navlarini yetkazib beradi?",
             "answer": "Oʻn uch xil: qora-qizil sanoat mayizi, toʻrt kalibrdagi qora mayiz, toʻrt kalibrdagi soyaki, sultana (oddiy va kalibrlangan) va ikki kalibrdagi oltin mayiz."
           }
+        ],
+        "origin": "Mayizimiz uchun uzum Oʻzbekistonning Samarqand, Qashqadaryo va Surxondaryo viloyatlarida yetishtiriladi.",
+        "process": [
+          "Xomashyoni qabul qilish va laboratoriya nazorati",
+          "Dastlabki tozalash va yumshatish",
+          "Bandini olib tashlash",
+          "Havo separatsiyasi",
+          "Kalibrlash",
+          "Yuvish va dezinfeksiya",
+          "Sirtini quritish",
+          "Fotoseparator orqali saralash",
+          "Moy bilan sayqallash",
+          "Metall detektori va rentgen (X-ray) nazorati",
+          "Qadoqlash"
         ]
       },
       "apricots": {
@@ -511,8 +529,19 @@
         "faq": [
           {
             "question": "Quritilgan oʻrikka oltingugurt bilan ishlov berilganmi?",
-            "answer": "Ha. Quritilgan oʻrikka oltingugurt dioksidi (SO2) bilan ishlov berilgan, miqdori 2000 ppm dan kam."
+            "answer": "Ha, standart quritilgan oʻrikka oltingugurt dioksidi (SO2) bilan ishlov berilgan, miqdori 2000 ppm dan kam. Oltingugurt dioksidisiz quritilgan oʻrik ham yetkazib beramiz — soʻrovingizda buni koʻrsating."
           }
+        ],
+        "origin": "Quritilgan oʻrigimiz uchun oʻrik Oʻzbekistonning Fargʻona, Namangan, Andijon va Jizzax viloyatlarida yetishtiriladi.",
+        "process": [
+          "Xomashyoni qabul qilish va laboratoriya nazorati",
+          "Dastlabki tozalash",
+          "Kalibrlash",
+          "Yuvish",
+          "Quritish",
+          "Fotoseparator orqali saralash",
+          "Magnit separatsiyasi va metall detektori",
+          "Tortish va qadoqlash"
         ]
       },
       "prunes": {
@@ -524,8 +553,20 @@
         "faq": [
           {
             "question": "Qaysi turdagi quritilgan olxoʻrini yetkazib berasiz?",
-            "answer": "Uch tur: ispan turi, venger turi va «Balonchik». Barchasi butun, danaksiz, A nav, 70/80 kalibr, namlik 24% gacha."
+            "answer": "Uch tur: ispan turi, venger turi va «Balonchik». Asosan butun, danaksiz quritilgan olxoʻri yetkazib beramiz (danakli — soʻrov boʻyicha), A nav, 70/80 kalibr, namlik 24% gacha."
           }
+        ],
+        "origin": "Quritilgan olxoʻrimiz uchun olxoʻri Oʻzbekistonning Samarqand, Toshkent va Fargʻona viloyatlarida yetishtiriladi.",
+        "process": [
+          "Qabul qilish va kalibrlash",
+          "Yuvish va bugʻlash",
+          "Danagini olib tashlash",
+          "Rentgen (X-ray) nazorati",
+          "Regidratatsiya va namlikni barqarorlashtirish",
+          "Konservant bilan ishlov berish",
+          "Yaltiratish",
+          "Metall detektori",
+          "Qadoqlash"
         ]
       },
       "walnuts": {
@@ -539,6 +580,20 @@
             "question": "Yongʻoq magʻzining qaysi navlarini yetkazib berasiz?",
             "answer": "Uch nav: «kapalak» (100%), oq (70% / 30%) va qahrabo rang (60% / 40%)."
           }
+        ],
+        "origin": "Yongʻogʻimiz Oʻzbekistonning Toshkent, Samarqand, Surxondaryo va Jizzax viloyatlarida yetishtiriladi.",
+        "process": [
+          "Poʻchoqli yongʻoqni qabul qilish",
+          "Tozalash va yuvish",
+          "Kalibrlash",
+          "Chaqish",
+          "Poʻchoqni dastlabki ajratish",
+          "Vibratsion elaklarda fraksiyalarga ajratish",
+          "Fotoseparator orqali saralash",
+          "Qoʻlda nazorat qilish",
+          "Changdan tozalash",
+          "Rentgen (X-ray) nazorati",
+          "Qadoqlash"
         ]
       },
       "peanuts": {
@@ -552,6 +607,17 @@
             "question": "Qaysi kalibrdagi yeryongʻoqni yetkazib berasiz?",
             "answer": "Qobiqli yeryongʻoq (1-nav), 1 untsiyada 50/60 va 60/70 magʻiz hamda moy ishlab chiqarish uchun 3-nav aralash magʻiz."
           }
+        ],
+        "origin": "Yeryongʻogʻimiz Oʻzbekistonning Samarqand, Surxondaryo va Toshkent viloyatlarida yetishtiriladi.",
+        "process": [
+          "Xomashyoni qabul qilish",
+          "Aralashmalardan tozalash",
+          "Poʻchogʻini archish",
+          "Kalibrlash",
+          "Fotoseparator orqali saralash",
+          "Qoʻlda nazorat",
+          "Metall detektori",
+          "Qadoqlash"
         ]
       }
     }

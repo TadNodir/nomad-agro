@@ -267,7 +267,7 @@
     "allEmails": "All Contact Emails",
     "allPhones": "All Phone Numbers",
     "address": "Address",
-    "addressValue": "100077, Sayram Street, Passage 7, House 52, Tashkent, Uzbekistan",
+    "addressValue": "100170, Sayram Street, Passage 7, House 52, Tashkent, Uzbekistan",
     "company": "\"NOMAD AGRO\" LLC",
     "form": {
       "title": "Send an Inquiry",
@@ -295,7 +295,7 @@
     "nav": "Navigation",
     "contactUs": "Contact",
     "company": "\"NOMAD AGRO\" LLC",
-    "address": "100077, Sayram Street, Passage 7, House 52,\nTashkent, Uzbekistan",
+    "address": "100170, Sayram Street, Passage 7, House 52,\nTashkent, Uzbekistan",
     "copyright": "© {year} \"NOMAD AGRO\" LLC. All rights reserved.",
     "noPrice": "Prices are not displayed — contact us for current rates.",
     "privacyNote": "B2B Wholesale Exporter · Tashkent, Uzbekistan",
@@ -384,7 +384,7 @@
       {
         "title": "Who we are",
         "body": [
-          "This website is operated by “NOMAD AGRO” LLC, 100077, Sayram Street, Passage 7, House 52, Tashkent, Uzbekistan (TIN 307 699 304). For any privacy question, email info@nomadagro.uz."
+          "This website is operated by “NOMAD AGRO” LLC, 100170, Sayram Street, Passage 7, House 52, Tashkent, Uzbekistan (TIN 307 699 304). For any privacy question, email info@nomadagro.uz."
         ]
       },
       {
@@ -469,7 +469,7 @@
       "faq": [
         {
           "question": "Where are your products grown?",
-          "answer": "In the foothill regions of Uzbekistan, including the Fergana Valley, Surkhandarya and Samarkand areas."
+          "answer": "In several regions of Uzbekistan: Samarkand, Kashkadarya, Surkhandarya, Jizzakh and Tashkent, and the Fergana Valley (Fergana, Namangan and Andijan). Each product page names the regions for that product."
         },
         {
           "question": "Which countries do you export to?",
@@ -482,7 +482,11 @@
       ],
       "related": "Other products",
       "backToCatalog": "Full catalog",
-      "about": "About Nomad Agro"
+      "about": "About Nomad Agro",
+      "originTitle": "Where it is grown",
+      "processTitle": "How we process it",
+      "packTitle": "Packaging and private label",
+      "packText": "Bulk cartons of 5 or 10 kg, and retail packs of 500 g and 1 kg, including under your own brand (private label)."
     },
     "groups": {
       "raisins": {
@@ -492,14 +496,28 @@
         "intro": "Nomad Agro exports raisins and sultanas from Uzbekistan in bulk. The range covers 13 grades and sizes: golden raisins, sultana raisins, black sun-dried raisins and Soyaki raisins, from industrial grade to the highest grade. All are packed in 5 or 10 kg boxes for importers, wholesalers and food manufacturers.",
         "specNote": "Foreign material: absent in all grades.",
         "extra": {
-          "title": "Raisins, sultanas and golden raisins: what's the difference?",
-          "text": "All three are dried grapes; the names differ by market. In the United Kingdom, light seedless raisins are usually sold as sultanas, while in the United States similar fruit is sold as golden raisins. In our range, Golden is the light raisin; Sultana, Black and Soyaki are darker varieties. The grade and size of each one is in the table above."
+          "title": "Raisins vs sultanas: sultana, golden, black and Soyaki explained",
+          "text": "Raisin is the general word for any dried grape; the names below say which grape it is and how it was dried. Sultana is a seedless grape variety dried in the sun without sulphur, which turns it brown. Golden raisins are the same sultana grapes treated with sulphur dioxide (SO2) so they do not darken in the sun: a sulphured sultana, also sold as golden sultana. Black raisins come from a different, dark grape variety and are not sulphured, as there is no light colour to protect. Soyaki is a premium way of drying: the grapes never lie in the sun and get neither sulphur nor alkali; they dry slowly in the shade, in a steady flow of air."
         },
         "faq": [
           {
             "question": "Which raisin varieties does Nomad Agro supply?",
             "answer": "Thirteen grades: black-red industrial raisins, black raisins in four sizes, Soyaki raisins in four sizes, sultana raisins (standard and calibrated) and golden raisins in two sizes."
           }
+        ],
+        "origin": "The grapes for our raisins are grown in the Samarkand, Kashkadarya and Surkhandarya regions of Uzbekistan.",
+        "process": [
+          "Intake and laboratory testing of the raw fruit",
+          "Pre-cleaning and loosening",
+          "Stem removal",
+          "Air separation",
+          "Sizing",
+          "Washing and disinfection",
+          "Surface drying",
+          "Optical sorting",
+          "Oil polishing",
+          "Metal detection and X-ray inspection",
+          "Packing"
         ]
       },
       "apricots": {
@@ -511,8 +529,19 @@
         "faq": [
           {
             "question": "Are your dried apricots sulphured?",
-            "answer": "Yes. They are treated with sulphur dioxide (SO2), below 2000 ppm."
+            "answer": "Yes, our standard dried apricots are treated with sulphur dioxide (SO2), below 2000 ppm. We also supply apricots dried without sulphur dioxide; ask for them in your inquiry."
           }
+        ],
+        "origin": "The apricots for our dried apricots are grown in the Fergana, Namangan, Andijan and Jizzakh regions of Uzbekistan.",
+        "process": [
+          "Intake and laboratory testing of the raw fruit",
+          "Pre-cleaning",
+          "Sizing",
+          "Washing",
+          "Drying",
+          "Optical sorting",
+          "Magnetic separation and metal detection",
+          "Weighing and packing"
         ]
       },
       "prunes": {
@@ -524,8 +553,20 @@
         "faq": [
           {
             "question": "Which types of prunes do you supply?",
-            "answer": "Three: Spain type, Hungarian type and Balonchik. All are whole and pitted, Grade A, count 70/80, with moisture up to 24%."
+            "answer": "Three: Spain type, Hungarian type and Balonchik. We mostly supply whole, pitted prunes (prunes with stones on request), Grade A, count 70/80, with moisture up to 24%."
           }
+        ],
+        "origin": "The plums for our prunes are grown in the Samarkand, Tashkent and Fergana regions of Uzbekistan.",
+        "process": [
+          "Intake and sizing",
+          "Washing and steaming",
+          "Pitting",
+          "X-ray inspection",
+          "Rehydration and moisture stabilisation",
+          "Preservative treatment",
+          "Glazing",
+          "Metal detection",
+          "Packing"
         ]
       },
       "walnuts": {
@@ -539,6 +580,20 @@
             "question": "Which walnut kernel grades do you supply?",
             "answer": "Three: butterfly (100%), white (70% / 30%) and amber (60% / 40%)."
           }
+        ],
+        "origin": "Our walnuts are grown in the Tashkent, Samarkand, Surkhandarya and Jizzakh regions of Uzbekistan.",
+        "process": [
+          "Intake of in-shell walnuts",
+          "Cleaning and washing",
+          "Sizing",
+          "Cracking",
+          "First shell separation",
+          "Grading into fractions on vibrating screens",
+          "Optical sorting",
+          "Manual inspection",
+          "Dust removal",
+          "X-ray inspection",
+          "Packing"
         ]
       },
       "peanuts": {
@@ -552,6 +607,17 @@
             "question": "What peanut sizes do you supply?",
             "answer": "In-shell peanuts (1st grade), kernels in counts 50/60 and 60/70 per ounce, and a 3rd-grade mixed kernel for oil production."
           }
+        ],
+        "origin": "Our peanuts are grown in the Samarkand, Surkhandarya and Tashkent regions of Uzbekistan.",
+        "process": [
+          "Intake",
+          "Cleaning of impurities",
+          "Shelling",
+          "Sizing",
+          "Optical sorting",
+          "Manual inspection",
+          "Metal detection",
+          "Packing"
         ]
       }
     }
