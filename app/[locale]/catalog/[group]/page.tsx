@@ -8,7 +8,7 @@ import { Section } from '@/components/ui/Section'
 import { ContactCTA } from '@/components/ui/ContactCTA'
 import { PageJsonLd, FaqJsonLd } from '@/components/shared/JsonLd'
 import { localePath } from '@/lib/site'
-import type { SpecValue } from '@/lib/catalog'
+import { productImage, type SpecValue } from '@/lib/catalog'
 import { PRODUCT_PAGES, productPage, groupProducts, cellFor, type Cell } from '@/lib/productPages'
 import { pageMetadata } from '@/lib/seo'
 
@@ -143,7 +143,7 @@ export default async function ProductGroupPage({ params }: { params: Params }) {
                     <th scope="row" className={`${td} text-left font-semibold`}>
                       <span className="flex items-center gap-3">
                         <Image
-                          src={`/images/catalog/${product.id}.webp`}
+                          src={productImage(product.id)}
                           alt=""
                           width={48}
                           height={48}

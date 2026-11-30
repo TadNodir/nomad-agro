@@ -8,7 +8,7 @@ import { Section } from '@/components/ui/Section'
 import { ContactCTA } from '@/components/ui/ContactCTA'
 import { PageJsonLd, ItemListJsonLd } from '@/components/shared/JsonLd'
 import { localePath } from '@/lib/site'
-import { CATALOG, type SpecValue } from '@/lib/catalog'
+import { CATALOG, productImage, type SpecValue } from '@/lib/catalog'
 import { pageMetadata } from '@/lib/seo'
 import { PRODUCT_PAGES, productPageSlug } from '@/lib/productPages'
 
@@ -139,7 +139,7 @@ export default async function CatalogPage({ params }: { params: Promise<{ locale
                   >
                     <div className={`aspect-[4/3] bg-gradient-to-br ${gradient} relative`}>
                       <Image
-                        src={`/images/catalog/${product.id}.webp`}
+                        src={productImage(product.id)}
                         alt={tItems(product.id)}
                         fill
                         sizes="(min-width: 1024px) 380px, (min-width: 640px) 45vw, 92vw"

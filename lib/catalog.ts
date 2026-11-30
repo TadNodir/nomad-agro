@@ -3,6 +3,13 @@
 // Product names live in messages/*.json under catalog.items.<id>; labels under
 // catalog.specs; worded values under catalog.values.
 
+// Product photos live in public/images/products/<id>.webp. next/image responses are cached
+// by browsers for 31 days (minimumCacheTTL in next.config.ts), so a photo replaced under the
+// same URL stays stale for returning visitors. When the photos change again, move them to a
+// new folder, update this constant and add a redirect from the old folder in next.config.ts.
+export const PRODUCT_IMAGE_DIR = '/images/products'
+export const productImage = (id: string) => `${PRODUCT_IMAGE_DIR}/${id}.webp`
+
 export type SpecLabel = 'grade' | 'packaging'
 
 export type ValueKey =

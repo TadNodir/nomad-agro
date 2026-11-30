@@ -72,6 +72,8 @@ const nextConfig: NextConfig = {
     return [
       // /en is gone: English lives at the root. Permanent, so old /en links keep working.
       { source: '/en', destination: '/', permanent: true },
+      // Product photos moved to a new folder so browsers drop their 31-day cached copies.
+      { source: '/images/catalog/:file*', destination: '/images/products/:file*', permanent: true },
       { source: '/en/products/dried-fruits', destination: '/catalog#dried-fruits', permanent: true },
       { source: '/en/products/nuts', destination: '/catalog#nuts', permanent: true },
       { source: '/en/products/:rest*', destination: '/catalog', permanent: true },
