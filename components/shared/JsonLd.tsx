@@ -159,45 +159,9 @@ export function FaqJsonLd({
   )
 }
 
-/**
- * A product group page as a Product entity (brand, origin, photos). Deliberately no offers,
- * price or ratings: the site publishes no prices, and invented values would be misleading.
- */
-export function ProductJsonLd({
-  name,
-  description,
-  href,
-  category,
-  images,
-}: {
-  name: string
-  description: string
-  href: string
-  category: string
-  images: string[]
-}) {
-  const url = siteUrl(href)
-  const data = {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    '@id': `${url}#product`,
-    name,
-    description,
-    url,
-    category,
-    image: images.map((src) => siteUrl(src)),
-    brand: { '@type': 'Brand', name: SITE.name },
-    countryOfOrigin: { '@type': 'Country', name: SITE.address.country },
-    mainEntityOfPage: { '@id': `${url}#webpage` },
-  }
-
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: toJsonLd(data) }}
-    />
-  )
-}
+// No Product markup on the product pages: Google treats a Product without offers (price),
+// review or aggregateRating as invalid ("Product snippets" error, Nov 2026), and the site
+// publishes none of those. Do not add invented prices or ratings to get around it.
 
 /** The product pages listed on /catalog, so search engines and AI see the range as one list. */
 export function ItemListJsonLd({ name, items }: { name: string; items: Array<{ name: string; href: string }> }) {
