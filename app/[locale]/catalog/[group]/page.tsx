@@ -9,7 +9,7 @@ import { ContactCTA } from '@/components/ui/ContactCTA'
 import { PageJsonLd, FaqJsonLd } from '@/components/shared/JsonLd'
 import { localePath } from '@/lib/site'
 import { productImage, type SpecValue } from '@/lib/catalog'
-import { PRODUCT_PAGES, productPage, groupProducts, cellFor, type Cell } from '@/lib/productPages'
+import { PRODUCT_PAGES, productPage, groupProducts, qualityFor, type Cell } from '@/lib/productPages'
 import { pageMetadata } from '@/lib/seo'
 
 type Params = Promise<{ locale: string; group: string }>
@@ -52,13 +52,15 @@ export default async function ProductGroupPage({ params }: { params: Params }) {
   const products = groupProducts(page.group)
   const specText = (value: SpecValue) =>
     typeof value === 'string' ? value : tValues(value.key, value.n ? { n: value.n } : undefined)
-  const cellText = (cell: Cell) =>
-    typeof cell === 'string' ? cell : tShared(`values.${cell.key}`, 'n' in cell ? { n: cell.n } : undefined)
+  const cellText = (cell: Cell) => (typeof cell === 'string' ? cell : tShared(`values.${cell.key}`))
 
   const faqs: Faq[] = [...(t.raw('faq') as Faq[]), ...(tShared.raw('faq') as Faq[])]
   const href = localePath(locale, `/catalog/${page.slug}`)
   const others = PRODUCT_PAGES.filter((p) => p.slug !== page.slug)
-  const hasQuality = page.columns.includes('quality')
+  // Origin, harvest, processing and the spec note appear only where the company has given them
+  // (not yet for almonds); a missing key in messages/*.json hides that part of the page.
+  const process = t.has('process') ? (t.raw('process') as string[]) : []
+  const hasDetails = t.has('origin') || t.has('harvest') || process.length > 0
   const th = 'px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-bark'
   const td = 'px-4 py-3 text-sm text-soil align-middle'
 
@@ -105,27 +107,18 @@ export default async function ProductGroupPage({ params }: { params: Params }) {
       <Section background="cream">
         <h2 className="font-serif text-display-sm font-semibold text-soil mb-6">{tShared('specTitle')}</h2>
         <div className="relative overflow-x-auto bg-white rounded-2xl border border-parchment shadow-sm">
-          <table className="w-full min-w-[640px] border-collapse">
+          <table className="w-full min-w-[560px] border-collapse">
             <thead>
               <tr className="bg-parchment/60">
                 <th scope="col" className={th}>
                   {tShared('columns.product')}
                 </th>
-                {page.columns.includes('quality') && (
-                  <th scope="col" className={th}>
-                    {tShared('columns.quality')}
-                  </th>
-                )}
+                <th scope="col" className={th}>
+                  {tShared('columns.quality')}
+                </th>
                 <th scope="col" className={th}>
                   {tSpecs('grade')}
                 </th>
-                {page.columns
-                  .filter((c) => c !== 'quality')
-                  .map((c) => (
-                    <th key={c} scope="col" className={th}>
-                      {tShared(`columns.${c}`)}
-                    </th>
-                  ))}
                 <th scope="col" className={th}>
                   {tSpecs('packaging')}
                 </th>
@@ -152,20 +145,8 @@ export default async function ProductGroupPage({ params }: { params: Params }) {
                         {tItems(product.id)}
                       </span>
                     </th>
-                    {page.columns.includes('quality') && (
-                      <td className={td}>{cellText(cellFor(page, product.id, 'quality'))}</td>
-                    )}
-                    <td className={td}>
-                      {/* Ungraded-by-size products repeat the quality grade here; show a dash instead. */}
-                      {hasQuality && typeof grade !== 'string' && grade.key === 'thirdIndustrial' ? '—' : specText(grade)}
-                    </td>
-                    {page.columns
-                      .filter((c) => c !== 'quality')
-                      .map((c) => (
-                        <td key={c} className={td}>
-                          {cellText(cellFor(page, product.id, c))}
-                        </td>
-                      ))}
+                    <td className={td}>{cellText(qualityFor(page, product.id))}</td>
+                    <td className={td}>{specText(grade)}</td>
                     <td className={td}>{specText(packaging)}</td>
                     <td className={td}>
                       <Link
@@ -182,29 +163,41 @@ export default async function ProductGroupPage({ params }: { params: Params }) {
             </tbody>
           </table>
         </div>
-        <p className="text-bark text-sm leading-relaxed max-w-3xl mt-5">{t('specNote')}</p>
-        <p className="text-bark text-sm leading-relaxed max-w-3xl mt-2">{tShared('priceNote')}</p>
+        {t.has('specNote') && <p className="text-bark text-sm leading-relaxed max-w-3xl mt-5">{t('specNote')}</p>}
+        <p className={`text-bark text-sm leading-relaxed max-w-3xl ${t.has('specNote') ? 'mt-2' : 'mt-5'}`}>
+          {tShared('priceNote')}
+        </p>
       </Section>
 
       {/* Origin, processing and packaging: the company's own answers (30 Nov 2026). */}
       <Section background="white">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
+        <div className={hasDetails ? 'grid grid-cols-1 lg:grid-cols-2 gap-10' : 'max-w-3xl'}>
           <div>
-            <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('originTitle')}</h2>
-            <p className="text-bark text-base leading-relaxed mb-10">{t('origin')}</p>
-            <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('harvestTitle')}</h2>
-            <p className="text-bark text-base leading-relaxed mb-10">{t('harvest')}</p>
+            {t.has('origin') && (
+              <>
+                <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('originTitle')}</h2>
+                <p className="text-bark text-base leading-relaxed mb-10">{t('origin')}</p>
+              </>
+            )}
+            {t.has('harvest') && (
+              <>
+                <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('harvestTitle')}</h2>
+                <p className="text-bark text-base leading-relaxed mb-10">{t('harvest')}</p>
+              </>
+            )}
             <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('packTitle')}</h2>
             <p className="text-bark text-base leading-relaxed">{tShared('packText')}</p>
           </div>
-          <div>
-            <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('processTitle')}</h2>
-            <ol className="list-decimal pl-5 space-y-1.5 text-bark text-base leading-relaxed marker:text-brand-green marker:font-semibold">
-              {(t.raw('process') as string[]).map((step) => (
-                <li key={step}>{step}</li>
-              ))}
-            </ol>
-          </div>
+          {process.length > 0 && (
+            <div>
+              <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('processTitle')}</h2>
+              <ol className="list-decimal pl-5 space-y-1.5 text-bark text-base leading-relaxed marker:text-brand-green marker:font-semibold">
+                {process.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+            </div>
+          )}
         </div>
       </Section>
 

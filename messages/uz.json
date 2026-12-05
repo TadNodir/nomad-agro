@@ -21,16 +21,16 @@
   "products": {
     "title": "Eksport qilinadigan quritilgan meva va yongʻoqlarimiz",
     "eyebrow": "Eksport assortimenti",
-    "subtitle": "Oʻzbekiston togʻ etaklaridan olingan beshta premium kategoriya.",
+    "subtitle": "Oʻzbekiston togʻ etaklaridan olingan oltita premium kategoriya.",
     "driedFruits": {
       "name": "Quritilgan mevalar",
       "slug": "dried-fruits",
-      "description": "Quritilgan mevalar: 13 xil mayiz, quritilgan oʻrik va olxoʻri — eksport sifatida, spetsifikatsiyalar soʻrov boʻyicha taqdim etiladi."
+      "description": "Quritilgan mevalar: sakkiz xil mayiz, quritilgan oʻrik va olxoʻri — eksport sifatida, spetsifikatsiyalar soʻrov boʻyicha taqdim etiladi."
     },
     "nuts": {
       "name": "Yongʻoqlar",
       "slug": "nuts",
-      "description": "Tozalangan yongʻoq va yeryongʻoq — qobiqli, magʻiz va moylik navlar — Oʻzbekistondan."
+      "description": "Yongʻoq magʻzi, qovurilgan yeryongʻoq va tozalangan bodom — Oʻzbekistondan."
     },
     "viewAll": "Toʻliq katalog"
   },
@@ -194,57 +194,44 @@
     "finalCtaText": "Qaysi mahsulotlar va qancha miqdorda kerakligini ayting — biz bir ish kuni ichida joriy narxlar va yetkazib berish variantlarini taqdim etamiz.",
     "sections": {
       "driedFruits": "Quritilgan mevalar: mayiz, quritilgan oʻrik, quritilgan olxoʻri",
-      "nuts": "Yongʻoqlar: yongʻoq va yeryongʻoq magʻzi"
+      "nuts": "Yongʻoqlar: yongʻoq magʻzi, yeryongʻoq va bodom"
     },
     "groups": {
       "raisins": "Mayiz",
       "apricots": "Quritilgan oʻrik",
       "prunes": "Quritilgan olxoʻri",
       "peanuts": "Yeryongʻoq",
-      "walnuts": "Yongʻoq"
+      "walnuts": "Yongʻoq",
+      "almonds": "Bodom"
     },
     "specs": {
       "grade": "Nav / kalibr",
       "packaging": "Qadoqlash"
     },
     "values": {
-      "firstGrade": "1-nav",
-      "thirdIndustrial": "3-nav, sanoat",
       "box5or10": "5 yoki 10 kg qutilar",
       "pcs100": "{n} dona / 100 g",
-      "pcsKg": "{n} dona / kg",
-      "perOunce": "1 untsiyada {n}",
-      "gradeACount": "A navi, soni {n}",
-      "mixedForOil": "3-nav, aralash (moy uchun)"
+      "size": "Oʻlcham {n}",
+      "sizeNo": "Oʻlcham №{n}"
     },
     "items": {
-      "raisinBlackRed": "Qora-qizil mayiz",
-      "raisinBlackSun220": "Quyoshda quritilgan qora mayiz (220–240)",
-      "raisinBlackSmall": "Qora mayiz, mayda",
-      "raisinBlackMedium": "Qora mayiz, oʻrtacha",
-      "raisinBlackSun200": "Quyoshda quritilgan qora mayiz (200–220)",
-      "raisinSoyakiSmall": "Soyaki mayizi, mayda",
-      "raisinSoyakiMedium": "Soyaki mayizi, oʻrtacha",
-      "raisinSoyakiLarge120": "Soyaki mayizi, yirik (120–130)",
-      "raisinSoyakiLarge100": "Soyaki mayizi, yirik (100–110)",
-      "raisinSultana": "Sultana mayizi",
-      "raisinGolden150": "Oltin mayiz (150–160)",
-      "raisinGolden120": "Oltin mayiz (120–140)",
-      "raisinSultanaCalibrated": "Kalibrlangan sultana mayizi",
-      "apricotBakery": "Qandolat va non sanoati uchun quritilgan oʻrik",
-      "apricotSubhanaLarge": "Subhana quritilgan oʻrigi (5.0–6.0 sm)",
-      "apricotSubhanaMedium": "Subhana quritilgan oʻrigi (4.0–4.5 sm)",
-      "apricotHandak": "Handak quritilgan oʻrigi",
-      "pruneSpain": "Quritilgan olxoʻri — ispan turi",
-      "pruneHungarian": "Quritilgan olxoʻri — venger turi",
-      "pruneBalonchik": "Quritilgan olxoʻri «Balonchik»",
-      "peanutInShell": "Qobiqli yeryongʻoq",
-      "peanutKernel6070": "Yeryongʻoq magʻzi 60/70",
-      "peanutKernel5060": "Yeryongʻoq magʻzi 50/60",
-      "peanutKernelOil": "Yeryongʻoq magʻzi, 3-nav (moy uchun)",
-      "walnutButterfly": "Tozalangan yongʻoq, «kapalak»",
-      "walnutWhite": "Tozalangan yongʻoq, oq",
-      "walnutAmber": "Tozalangan yongʻoq, qahrabo rang"
+      "raisinRedThompson": "Red Thompson mayizi",
+      "raisinGoldenStandard": "Oltin mayiz, standart",
+      "raisinGoldenJumbo": "Oltin mayiz «Jumbo»",
+      "raisinSoyaki170": "Soyaki mayizi (170)",
+      "raisinSoyaki120": "Soyaki mayizi (120–130)",
+      "raisinSoyaki100": "Soyaki mayizi (100)",
+      "raisinKunaki300": "Kunaki qora mayizi (300–400)",
+      "raisinKunaki200": "Kunaki qora mayizi (200–220)",
+      "apricotSubhanaNatural": "Subhana quritilgan oʻrigi, tabiiy (oltingugurtsiz)",
+      "apricotLimonka": "Limonka quritilgan oʻrigi",
+      "apricotIsfarak": "Isfarak quritilgan oʻrigi",
+      "pruneHungarianPitted": "Venger quritilgan olxoʻrisi, danaksiz",
+      "walnut100": "Yongʻoq magʻzi 100% («kapalak»)",
+      "walnut7030": "Yongʻoq magʻzi 70/30",
+      "walnutAmber8020": "Yongʻoq magʻzi, qahrabo rang, 80/20",
+      "peanutRoasted": "Qovurilgan yeryongʻoq magʻzi",
+      "almondKernel": "Tozalangan bodom magʻzi"
     },
     "requestSpec": "Spetsifikatsiyani soʻrash"
   },
@@ -353,7 +340,7 @@
   "seo": {
     "home": {
       "title": "Quritilgan mevalar va yongʻoqlar ulgurji, eksport | Nomad Agro",
-      "description": "Oʻzbekistondan mayiz, quritilgan oʻrik, quritilgan olxoʻri, yongʻoq va yeryongʻoq magʻzining ulgurji yetkazuvchisi. Eksport, ISO 22000 sertifikati."
+      "description": "Oʻzbekistondan mayiz, quritilgan oʻrik, quritilgan olxoʻri, yongʻoq magʻzi, yeryongʻoq va bodomning ulgurji yetkazuvchisi. Eksport, ISO 22000 sertifikati."
     },
     "about": {
       "title": "Nomad Agro haqida | Oʻzbekistondan eksportchi",
@@ -365,7 +352,7 @@
     },
     "catalog": {
       "title": "Quritilgan mevalar va yongʻoqlar katalogi, ulgurji | Nomad Agro",
-      "description": "Mayiz, quritilgan oʻrik, quritilgan olxoʻri, yongʻoq va yeryongʻoq magʻzi ulgurji: navlar, kalibrlar va qadoqlash. Ulgurji narxlarni soʻrang."
+      "description": "Mayiz, quritilgan oʻrik, quritilgan olxoʻri, yongʻoq magʻzi, yeryongʻoq va bodom ulgurji: navlar, kalibrlar va qadoqlash. Ulgurji narxlarni soʻrang."
     },
     "contacts": {
       "title": "Nomad Agro bilan bogʻlaning | Ulgurji soʻrovlar va narx takliflari",
@@ -445,19 +432,10 @@
       "specTitle": "Navlar va xususiyatlar",
       "columns": {
         "product": "Mahsulot",
-        "quality": "Sifat navi",
-        "moisture": "Namlik",
-        "sulphur": "Oltingugurt",
-        "damaged": "Shikastlangan mevalar",
-        "splitBroken": "Yorilgan / singan",
-        "admixture": "Aralashma"
+        "quality": "Sifat navi"
       },
       "values": {
-        "highest": "Oliy",
-        "first": "1-nav",
-        "second": "2-nav",
-        "thirdIndustrial": "3-nav, sanoat",
-        "gPerKg": "{n} g/kg"
+        "highest": "Oliy"
       },
       "priceNote": "Biz narxlarni eʼlon qilmaymiz: ular hosil va mavjudlikka qarab oʻzgaradi. Soʻrov yuboring — bir ish kuni ichida joriy taklifni yuboramiz.",
       "qualityTitle": "Sifat va sertifikatlar",
@@ -492,9 +470,9 @@
     "groups": {
       "raisins": {
         "title": "Mayiz ulgurji, Oʻzbekistondan eksport | Nomad Agro",
-        "description": "Oʻzbekistondan ulgurji mayiz: oltin, sultana, qora va soyaki — 13 nav va kalibr, 5 yoki 10 kg qutilarda. Ulgurji narxni soʻrang.",
+        "description": "Oʻzbekistondan ulgurji mayiz: oltin, soyaki, Kunaki qora mayizi va Red Thompson — oliy nav, 5 yoki 10 kg qutilarda. Ulgurji narxni soʻrang.",
         "h1": "Oʻzbekistondan ulgurji mayiz",
-        "intro": "Nomad Agro Oʻzbekistondan mayizni katta hajmda eksport qiladi. Assortimentda 13 nav va kalibr bor: oltin mayiz, sultana, quyoshda quritilgan qora mayiz va soyaki — sanoat navidan oliy navgacha. Mayiz importchilar, ulgurji kompaniyalar va oziq-ovqat ishlab chiqaruvchilar uchun 5 yoki 10 kg qutilarga qadoqlanadi.",
+        "intro": "Nomad Agro Oʻzbekistondan mayizni katta hajmda eksport qiladi. Assortimentda sakkiz xil va kalibr bor, barchasi oliy navda: Red Thompson, oltin mayiz (standart va «Jumbo»), uch kalibrdagi soyaki va ikki kalibrdagi Kunaki qora mayizi. Mayiz importchilar, ulgurji kompaniyalar va oziq-ovqat ishlab chiqaruvchilar uchun 5 yoki 10 kg qutilarga qadoqlanadi.",
         "specNote": "Begona aralashmalar: barcha navlarda yoʻq.",
         "extra": {
           "title": "Mayiz va sultana: sultana, oltin, qora va soyaki farqi",
@@ -503,7 +481,7 @@
         "faq": [
           {
             "question": "Nomad Agro qaysi mayiz navlarini yetkazib beradi?",
-            "answer": "Oʻn uch xil: qora-qizil sanoat mayizi, toʻrt kalibrdagi qora mayiz, toʻrt kalibrdagi soyaki, sultana (oddiy va kalibrlangan) va ikki kalibrdagi oltin mayiz."
+            "answer": "Sakkiz xil, barchasi oliy navda: Red Thompson (100 g da 280–330 dona), oltin mayiz — standart (280–300) va «Jumbo» (120–130), uch kalibrdagi soyaki (170, 120–130 va 100) va ikki kalibrdagi Kunaki qora mayizi (300–400 va 200–220)."
           }
         ],
         "origin": "Mayizimiz uchun uzum Oʻzbekistonning Samarqand, Qashqadaryo va Surxondaryo viloyatlarida yetishtiriladi.",
@@ -520,18 +498,18 @@
           "Metall detektori va rentgen (X-ray) nazorati",
           "Qadoqlash"
         ],
-        "harvest": "Uzum avgustdan oktyabrgacha teriladi va quritiladi, shuning uchun yangi hosil mayizi kuzda paydo boʻladi. Sultana va qora mayiz 12 oy, oltin mayiz 24 oy saqlanadi, agar harorat toʻgʻri boʻlsa: oltin mayiz 0 dan +5 °C gacha, soyaki +10 dan +16 °C gacha, sultana +10 dan +18 °C gacha."
+        "harvest": "Uzum avgustdan oktyabrgacha teriladi va quritiladi, shuning uchun yangi hosil mayizi kuzda paydo boʻladi. Qora mayiz, jumladan soyaki, +10 dan +16 °C gacha haroratda 12 oy, oltin mayiz esa 0 dan +5 °C gacha haroratda 24 oy saqlanadi."
       },
       "apricots": {
         "title": "Quritilgan oʻrik ulgurji, Oʻzbekistondan | Nomad Agro",
-        "description": "Oʻzbekistondan ulgurji quritilgan oʻrik: Subhana va Handak navlari, qandolat sanoati uchun oʻrik. Oliy va 1-nav. Ulgurji narxni soʻrang.",
+        "description": "Oʻzbekistondan ulgurji quritilgan oʻrik: tabiiy (oltingugurtsiz) Subhana, Limonka va Isfarak — oliy nav, №1 va №5 oʻlchamlar. Ulgurji narxni soʻrang.",
         "h1": "Oʻzbekistondan ulgurji quritilgan oʻrik",
-        "intro": "Nomad Agro Oʻzbekistondan quritilgan oʻrikni katta hajmda eksport qiladi. Biz ikki oʻlchamdagi Subhana, Handak hamda qandolat va non sanoati uchun quritilgan oʻrikni oliy va 1-navda yetkazib beramiz. Namlik — 17–24%.",
-        "specNote": "Begona aralashmalar: barcha navlarda yoʻq.",
+        "intro": "Nomad Agro Oʻzbekistondan quritilgan oʻrikni katta hajmda eksport qiladi. Biz oliy navdagi uch xil quritilgan oʻrikni yetkazib beramiz: oltingugurt dioksidisiz quritilgan tabiiy Subhana va Limonka (ikkalasi №1 oʻlchamda) hamda Isfarak (№5 oʻlchamda). Namlik — 17–24%.",
+        "specNote": "Oʻlchamlar №1 (36 mm) dan №6 (26 mm) gacha boʻlgan shkala boʻyicha. Begona aralashmalar: barcha navlarda yoʻq.",
         "faq": [
           {
             "question": "Quritilgan oʻrikka oltingugurt bilan ishlov berilganmi?",
-            "answer": "Ha, standart quritilgan oʻrikka oltingugurt dioksidi (SO2) bilan ishlov berilgan, miqdori 2000 ppm dan kam. Oltingugurt dioksidisiz quritilgan oʻrik ham yetkazib beramiz — soʻrovingizda buni koʻrsating."
+            "answer": "Toʻq sariq rangli quritilgan oʻrik — Limonka va Isfarak — oltingugurt dioksidi (SO2) bilan ishlov berilgan, miqdori 2000 ppm dan kam; shu tufayli rangi saqlanadi. Tabiiy Subhana oltingugurt dioksidisiz quritiladi, shuning uchun u toʻq jigarrang boʻladi."
           }
         ],
         "origin": "Quritilgan oʻrigimiz uchun oʻrik Oʻzbekistonning Fargʻona, Namangan, Andijon va Jizzax viloyatlarida yetishtiriladi.",
@@ -549,14 +527,14 @@
       },
       "prunes": {
         "title": "Quritilgan olxoʻri ulgurji, Oʻzbekistondan | Nomad Agro",
-        "description": "Oʻzbekistondan ulgurji quritilgan olxoʻri: danaksiz, A nav, 70/80 kalibr — ispan va venger turi, «Balonchik». Ulgurji narxni soʻrang.",
+        "description": "Oʻzbekistondan ulgurji quritilgan olxoʻri: danaksiz venger olxoʻrisi, 80/90 oʻlcham, oliy nav, 5 yoki 10 kg qutilarda. Ulgurji narxni soʻrang.",
         "h1": "Oʻzbekistondan ulgurji quritilgan olxoʻri",
-        "intro": "Nomad Agro Oʻzbekistondan quritilgan olxoʻrini katta hajmda eksport qiladi. Biz uch turni — ispan, venger va «Balonchik»ni — butun, danaksiz holda, A navda, 70/80 kalibrda, 24% gacha namlik bilan ulgurji kompaniyalar va oziq-ovqat ishlab chiqaruvchilarga yetkazib beramiz.",
+        "intro": "Nomad Agro Oʻzbekistondan quritilgan olxoʻrini katta hajmda eksport qiladi. Biz venger turidagi quritilgan olxoʻrini butun, danaksiz holda, oliy navda, 80/90 oʻlchamda, 24% gacha namlik bilan ulgurji kompaniyalar va oziq-ovqat ishlab chiqaruvchilarga yetkazib beramiz.",
         "specNote": "Zararkunandalar va begona aralashmalar: aniqlanmagan.",
         "faq": [
           {
-            "question": "Qaysi turdagi quritilgan olxoʻrini yetkazib berasiz?",
-            "answer": "Uch tur: ispan turi, venger turi va «Balonchik». Asosan butun, danaksiz quritilgan olxoʻri yetkazib beramiz (danakli — soʻrov boʻyicha), A nav, 70/80 kalibr, namlik 24% gacha."
+            "question": "Qanday quritilgan olxoʻri yetkazib berasiz?",
+            "answer": "Venger turidagi quritilgan olxoʻri: butun, danaksiz, oliy nav, 80/90 oʻlcham, namlik 24% gacha."
           }
         ],
         "origin": "Quritilgan olxoʻrimiz uchun olxoʻri Oʻzbekistonning Samarqand, Toshkent va Fargʻona viloyatlarida yetishtiriladi.",
@@ -575,14 +553,14 @@
       },
       "walnuts": {
         "title": "Yongʻoq magʻzi ulgurji, Oʻzbekistondan | Nomad Agro",
-        "description": "Oʻzbekistondan ulgurji tozalangan yongʻoq: «kapalak», oq va qahrabo rang magʻiz. Ulgurji narx va spetsifikatsiyani soʻrang.",
+        "description": "Oʻzbekistondan ulgurji tozalangan yongʻoq: «kapalak» 100%, 70/30 va qahrabo rang 80/20 — oliy nav. Ulgurji narx va spetsifikatsiyani soʻrang.",
         "h1": "Oʻzbekistondan ulgurji yongʻoq magʻzi",
-        "intro": "Nomad Agro Oʻzbekistondan yongʻoq magʻzini katta hajmda eksport qiladi. Biz tozalangan yongʻoqni uch navda yetkazib beramiz: «kapalak», oq va qahrabo rang.",
+        "intro": "Nomad Agro Oʻzbekistondan yongʻoq magʻzini katta hajmda eksport qiladi. Biz tozalangan yongʻoqni oliy navda, uch xilda yetkazib beramiz: «kapalak» (100%), 70/30 va qahrabo rang (80/20).",
         "specNote": "Mogʻor va aralashmalar: hech bir navda yoʻl qoʻyilmaydi.",
         "faq": [
           {
             "question": "Yongʻoq magʻzining qaysi navlarini yetkazib berasiz?",
-            "answer": "Uch nav: «kapalak» (100%), oq (70% / 30%) va qahrabo rang (60% / 40%)."
+            "answer": "Uch xil, barchasi oliy navda: «kapalak» (100%), 70% / 30% va qahrabo rang (80% / 20%)."
           }
         ],
         "origin": "Yongʻogʻimiz Oʻzbekistonning Toshkent, Samarqand, Surxondaryo va Jizzax viloyatlarida yetishtiriladi.",
@@ -602,15 +580,14 @@
         "harvest": "Yongʻoq sentyabr–oktyabr oylarida teriladi va yangi hosilni kelishi bilanoq qayta ishlashni boshlaymiz. Saqlash shartlariga rioya qilinsa, magʻiz 12 oy saqlanadi."
       },
       "peanuts": {
-        "title": "Yeryongʻoq ulgurji, Oʻzbekistondan | Nomad Agro",
-        "description": "Oʻzbekistondan ulgurji yeryongʻoq: qobiqli, magʻiz 50/60 va 60/70, moy uchun yeryongʻoq. Ulgurji narx va spetsifikatsiyani soʻrang.",
-        "h1": "Oʻzbekistondan ulgurji yeryongʻoq",
-        "intro": "Nomad Agro Oʻzbekistondan yeryongʻoqni katta hajmda eksport qiladi. Biz qobiqli yeryongʻoq, 1 untsiyada 50/60 va 60/70 kalibrli magʻiz hamda moy ishlab chiqarish uchun 3-nav magʻizni yetkazib beramiz. Namlik — 6–7%.",
-        "specNote": "Begona aralashmalar va mogʻor: barcha navlarda yoʻq.",
+        "title": "Qovurilgan yeryongʻoq ulgurji, Oʻzbekistondan | Nomad Agro",
+        "description": "Oʻzbekistondan ulgurji qovurilgan yeryongʻoq magʻzi: oliy nav, 6+ oʻlcham, 5 yoki 10 kg qutilarda. Ulgurji narx va spetsifikatsiyani soʻrang.",
+        "h1": "Oʻzbekistondan ulgurji qovurilgan yeryongʻoq",
+        "intro": "Nomad Agro Oʻzbekistondan yeryongʻoqni katta hajmda eksport qiladi. Biz oliy navdagi qovurilgan yeryongʻoq magʻzini 6+ oʻlchamda, 5 yoki 10 kg qutilarda ulgurji kompaniyalar va oziq-ovqat ishlab chiqaruvchilarga yetkazib beramiz.",
         "faq": [
           {
-            "question": "Qaysi kalibrdagi yeryongʻoqni yetkazib berasiz?",
-            "answer": "Qobiqli yeryongʻoq (1-nav), 1 untsiyada 50/60 va 60/70 magʻiz hamda moy ishlab chiqarish uchun 3-nav aralash magʻiz."
+            "question": "Qanday yeryongʻoq yetkazib berasiz?",
+            "answer": "Oliy navdagi qovurilgan yeryongʻoq magʻzi, 6+ oʻlcham."
           }
         ],
         "origin": "Yeryongʻogʻimiz Oʻzbekistonning Samarqand, Surxondaryo va Toshkent viloyatlarida yetishtiriladi.",
@@ -624,7 +601,19 @@
           "Metall detektori",
           "Qadoqlash"
         ],
-        "harvest": "Yeryongʻoq sentyabr–oktyabr oylarida yigʻib olinadi. Saqlash shartlariga rioya qilinsa, poʻchoqli yeryongʻoq va magʻiz 12 oy saqlanadi."
+        "harvest": "Yeryongʻoq sentyabr–oktyabr oylarida yigʻib olinadi. Saqlash shartlariga rioya qilinsa, yeryongʻoq magʻzi 12 oy saqlanadi."
+      },
+      "almonds": {
+        "title": "Bodom magʻzi ulgurji, Oʻzbekistondan | Nomad Agro",
+        "description": "Oʻzbekistondan ulgurji tozalangan bodom: oliy navdagi bodom magʻzi, 12+ oʻlcham, 5 yoki 10 kg qutilarda. Ulgurji narx va spetsifikatsiyani soʻrang.",
+        "h1": "Oʻzbekistondan ulgurji bodom magʻzi",
+        "intro": "Nomad Agro Oʻzbekistondan bodomni katta hajmda eksport qiladi. Biz oliy navdagi tozalangan bodom magʻzini 12+ oʻlchamda, 5 yoki 10 kg qutilarda importchilar, ulgurji kompaniyalar va oziq-ovqat ishlab chiqaruvchilarga yetkazib beramiz.",
+        "faq": [
+          {
+            "question": "Qanday bodom yetkazib berasiz?",
+            "answer": "Oliy navdagi tozalangan bodom magʻzi, 12+ oʻlcham. Spetsifikatsiya va joriy narxni olish uchun soʻrov yuboring."
+          }
+        ]
       }
     }
   }

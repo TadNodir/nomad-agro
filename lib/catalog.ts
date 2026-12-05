@@ -1,4 +1,5 @@
-// Single source of truth for the product range (mirrors public/NOMAD_AGRO_PRODUCTS.pdf).
+// Single source of truth for the product range: the company's product list of 5 Dec 2026
+// (17 products, all highest grade). public/NOMAD_AGRO_PRODUCTS.pdf predates it.
 // Each card shows only two facts: grade / caliber and packaging.
 // Product names live in messages/*.json under catalog.items.<id>; labels under
 // catalog.specs; worded values under catalog.values.
@@ -12,15 +13,7 @@ export const productImage = (id: string) => `${PRODUCT_IMAGE_DIR}/${id}.webp`
 
 export type SpecLabel = 'grade' | 'packaging'
 
-export type ValueKey =
-  | 'firstGrade'
-  | 'thirdIndustrial'
-  | 'box5or10'
-  | 'pcs100'
-  | 'pcsKg'
-  | 'perOunce'
-  | 'gradeACount'
-  | 'mixedForOil'
+export type ValueKey = 'box5or10' | 'pcs100' | 'size' | 'sizeNo'
 
 /** Plain text or a translated value, optionally with a number/range `n`. */
 export type SpecValue = string | { key: ValueKey; n?: string }
@@ -30,7 +23,7 @@ export interface Product {
   specs: Array<[SpecLabel, SpecValue]>
 }
 
-export type GroupId = 'raisins' | 'apricots' | 'prunes' | 'peanuts' | 'walnuts'
+export type GroupId = 'raisins' | 'apricots' | 'prunes' | 'walnuts' | 'peanuts' | 'almonds'
 
 export interface ProductGroup {
   id: GroupId
@@ -57,15 +50,12 @@ const product = (id: string, grade: SpecValue): Product => ({
   ],
 })
 
+/** Pieces per 100 g (raisins). */
 const pcs100 = (n: string): SpecValue => ({ key: 'pcs100', n })
-
-// Values below follow the product specification sheets where one exists
-// (Soyaki black, golden, sultana, apricots, prunes); other products use the catalog PDF.
-const SOYAKI = pcs100('160–200')
-const GOLDEN = pcs100('280–330')
-const SULTANA = pcs100('280–320')
-const APRICOT: SpecValue = { key: 'pcsKg', n: '100–220' }
-const PRUNE: SpecValue = { key: 'gradeACount', n: '70/80' }
+/** Numbered size, e.g. "Size No. 1" (dried apricots). */
+const sizeNo = (n: string): SpecValue => ({ key: 'sizeNo', n })
+/** Size as the company writes it, e.g. "Size 80/90". */
+const size = (n: string): SpecValue => ({ key: 'size', n })
 
 export const CATALOG: CatalogCategory[] = [
   {
@@ -76,33 +66,27 @@ export const CATALOG: CatalogCategory[] = [
       {
         id: 'raisins',
         products: [
-          product('raisinBlackRed', { key: 'thirdIndustrial' }),
-          product('raisinBlackSun220', pcs100('220–240')),
-          product('raisinBlackSmall', pcs100('400–440')),
-          product('raisinBlackMedium', pcs100('300–400')),
-          product('raisinBlackSun200', pcs100('200–220')),
-          product('raisinSoyakiSmall', SOYAKI),
-          product('raisinSoyakiMedium', SOYAKI),
-          product('raisinSoyakiLarge120', SOYAKI),
-          product('raisinSoyakiLarge100', SOYAKI),
-          product('raisinSultana', SULTANA),
-          product('raisinGolden150', GOLDEN),
-          product('raisinGolden120', GOLDEN),
-          product('raisinSultanaCalibrated', SULTANA),
+          product('raisinRedThompson', pcs100('280–330')),
+          product('raisinGoldenStandard', pcs100('280–300')),
+          product('raisinGoldenJumbo', pcs100('120–130')),
+          product('raisinSoyaki170', pcs100('170')),
+          product('raisinSoyaki120', pcs100('120–130')),
+          product('raisinSoyaki100', pcs100('100')),
+          product('raisinKunaki300', pcs100('300–400')),
+          product('raisinKunaki200', pcs100('200–220')),
         ],
       },
       {
         id: 'apricots',
         products: [
-          product('apricotBakery', APRICOT),
-          product('apricotSubhanaLarge', APRICOT),
-          product('apricotSubhanaMedium', APRICOT),
-          product('apricotHandak', APRICOT),
+          product('apricotSubhanaNatural', sizeNo('1')),
+          product('apricotLimonka', sizeNo('1')),
+          product('apricotIsfarak', sizeNo('5')),
         ],
       },
       {
         id: 'prunes',
-        products: [product('pruneSpain', PRUNE), product('pruneHungarian', PRUNE), product('pruneBalonchik', PRUNE)],
+        products: [product('pruneHungarianPitted', size('80/90'))],
       },
     ],
   },
@@ -112,21 +96,20 @@ export const CATALOG: CatalogCategory[] = [
     gradient: 'from-stone-700 to-amber-900',
     groups: [
       {
-        id: 'peanuts',
+        id: 'walnuts',
         products: [
-          product('peanutInShell', { key: 'firstGrade' }),
-          product('peanutKernel6070', { key: 'perOunce', n: '60/70' }),
-          product('peanutKernel5060', { key: 'perOunce', n: '50/60' }),
-          product('peanutKernelOil', { key: 'mixedForOil' }),
+          product('walnut100', '100%'),
+          product('walnut7030', '70% / 30%'),
+          product('walnutAmber8020', '80% / 20%'),
         ],
       },
       {
-        id: 'walnuts',
-        products: [
-          product('walnutButterfly', '100%'),
-          product('walnutWhite', '70% / 30%'),
-          product('walnutAmber', '60% / 40%'),
-        ],
+        id: 'peanuts',
+        products: [product('peanutRoasted', size('6+'))],
+      },
+      {
+        id: 'almonds',
+        products: [product('almondKernel', size('12+'))],
       },
     ],
   },

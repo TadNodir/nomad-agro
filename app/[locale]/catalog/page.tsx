@@ -130,7 +130,7 @@ export default async function CatalogPage({ params }: { params: Promise<{ locale
                 </h3>
               )}
 
-              {/* No per-card reveal animation: with 27 cards it made photos pop in after scrolling. */}
+              {/* No per-card reveal animation: with many cards it made photos pop in after scrolling. */}
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {group.products.map((product) => (
                   <div

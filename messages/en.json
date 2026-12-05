@@ -21,16 +21,16 @@
   "products": {
     "title": "Dried Fruits & Nuts We Export",
     "eyebrow": "Export Range",
-    "subtitle": "Five premium categories sourced from Uzbekistan's foothill regions.",
+    "subtitle": "Six premium categories sourced from Uzbekistan's foothill regions.",
     "driedFruits": {
       "name": "Dried Fruits",
       "slug": "dried-fruits",
-      "description": "Raisins in 13 grades and sizes, dried apricots, and prunes — export-grade, with quality specifications available on request."
+      "description": "Raisins in eight types and sizes, dried apricots and prunes — export-grade, with quality specifications available on request."
     },
     "nuts": {
       "name": "Nuts",
       "slug": "nuts",
-      "description": "Peeled walnuts and peanuts — in shell, kernels, and oil grade — from Uzbekistan."
+      "description": "Walnut kernels, roasted peanuts and shelled almonds from Uzbekistan."
     },
     "viewAll": "View Full Catalog"
   },
@@ -193,58 +193,45 @@
     "finalCtaTitle": "Request a Custom Quote",
     "finalCtaText": "Tell us which products and quantities you need — we will provide current pricing and shipping options within one business day.",
     "sections": {
-      "driedFruits": "Dried Fruits: Raisins, Sultanas, Dried Apricots, Prunes",
-      "nuts": "Nuts: Walnut and Peanut Kernels"
+      "driedFruits": "Dried Fruits: Raisins, Dried Apricots, Prunes",
+      "nuts": "Nuts: Walnut Kernels, Peanuts and Almonds"
     },
     "groups": {
       "raisins": "Raisins",
       "apricots": "Dried Apricots",
       "prunes": "Prunes",
       "peanuts": "Peanuts",
-      "walnuts": "Walnuts"
+      "walnuts": "Walnuts",
+      "almonds": "Almonds"
     },
     "specs": {
       "grade": "Grade / caliber",
       "packaging": "Packaging"
     },
     "values": {
-      "firstGrade": "1st grade",
-      "thirdIndustrial": "3rd grade, industrial",
       "box5or10": "5 or 10 kg boxes",
       "pcs100": "{n} pcs / 100 g",
-      "pcsKg": "{n} pcs / kg",
-      "perOunce": "{n} per 1 ounce",
-      "gradeACount": "Grade A, count {n}",
-      "mixedForOil": "3rd grade, mixed (for oil)"
+      "size": "Size {n}",
+      "sizeNo": "Size No. {n}"
     },
     "items": {
-      "raisinBlackRed": "Black-Red Raisins",
-      "raisinBlackSun220": "Black Sun-Dried Raisins (220–240)",
-      "raisinBlackSmall": "Black Raisins, Small",
-      "raisinBlackMedium": "Black Raisins, Medium",
-      "raisinBlackSun200": "Black Sun-Dried Raisins (200–220)",
-      "raisinSoyakiSmall": "Soyaki Raisins, Small",
-      "raisinSoyakiMedium": "Soyaki Raisins, Medium",
-      "raisinSoyakiLarge120": "Soyaki Raisins, Large (120–130)",
-      "raisinSoyakiLarge100": "Soyaki Raisins, Large (100–110)",
-      "raisinSultana": "Sultana Raisins",
-      "raisinGolden150": "Golden Raisins (150–160)",
-      "raisinGolden120": "Golden Raisins (120–140)",
-      "raisinSultanaCalibrated": "Sultana Raisins, Calibrated",
-      "apricotBakery": "Dried Apricots for Confectionery & Bakery",
-      "apricotSubhanaLarge": "Subhana Apricots (5.0–6.0 cm)",
-      "apricotSubhanaMedium": "Subhana Apricots (4.0–4.5 cm)",
-      "apricotHandak": "Handak Apricots",
-      "pruneSpain": "Prunes — Spain Type",
-      "pruneHungarian": "Prunes — Hungarian Type",
-      "pruneBalonchik": "Prunes — Balonchik",
-      "peanutInShell": "Peanuts, In Shell",
-      "peanutKernel6070": "Peanut Kernels 60/70",
-      "peanutKernel5060": "Peanut Kernels 50/60",
-      "peanutKernelOil": "Peanut Kernels, 3rd Grade (for Oil)",
-      "walnutButterfly": "Peeled Walnuts, Butterfly",
-      "walnutWhite": "Peeled Walnuts, White",
-      "walnutAmber": "Peeled Walnuts, Amber"
+      "raisinRedThompson": "Red Thompson Raisins",
+      "raisinGoldenStandard": "Golden Raisins, Standard",
+      "raisinGoldenJumbo": "Golden Raisins, Jumbo",
+      "raisinSoyaki170": "Soyaki Raisins (170)",
+      "raisinSoyaki120": "Soyaki Raisins (120–130)",
+      "raisinSoyaki100": "Soyaki Raisins (100)",
+      "raisinKunaki300": "Kunaki Black Raisins (300–400)",
+      "raisinKunaki200": "Kunaki Black Raisins (200–220)",
+      "apricotSubhanaNatural": "Subhana Dried Apricots, Natural (Unsulphured)",
+      "apricotLimonka": "Limonka Dried Apricots",
+      "apricotIsfarak": "Isfarak Dried Apricots",
+      "pruneHungarianPitted": "Hungarian Prunes, Pitted",
+      "walnut100": "Walnut Kernels 100% (Butterfly)",
+      "walnut7030": "Walnut Kernels 70/30",
+      "walnutAmber8020": "Walnut Kernels, Amber 80/20",
+      "peanutRoasted": "Roasted Peanut Kernels",
+      "almondKernel": "Almond Kernels, Shelled"
     },
     "requestSpec": "Request spec sheet"
   },
@@ -353,7 +340,7 @@
   "seo": {
     "home": {
       "title": "Dried Fruits & Nuts Wholesale from Uzbekistan | Nomad Agro",
-      "description": "Wholesale supplier of raisins, sultanas, dried apricots, prunes, walnut and peanut kernels from Uzbekistan. Bulk export, ISO 22000 certified."
+      "description": "Wholesale supplier of raisins, dried apricots, prunes, walnut kernels, peanuts and almonds from Uzbekistan. Bulk export, ISO 22000 certified."
     },
     "about": {
       "title": "About Nomad Agro | B2B Exporter from Uzbekistan",
@@ -365,7 +352,7 @@
     },
     "catalog": {
       "title": "Wholesale Dried Fruits & Nuts in Bulk | Nomad Agro",
-      "description": "Raisins, sultanas, dried apricots, prunes, walnut and peanut kernels in bulk from Uzbekistan: grades, sizes and packaging. Request wholesale prices."
+      "description": "Raisins, dried apricots, prunes, walnut kernels, peanuts and almonds in bulk from Uzbekistan: grades, sizes and packaging. Request wholesale prices."
     },
     "contacts": {
       "title": "Contact Nomad Agro | Wholesale Inquiries & Quote Requests",
@@ -445,19 +432,10 @@
       "specTitle": "Grades and specifications",
       "columns": {
         "product": "Product",
-        "quality": "Quality grade",
-        "moisture": "Moisture",
-        "sulphur": "Sulphur",
-        "damaged": "Damaged fruit",
-        "splitBroken": "Split / broken",
-        "admixture": "Admixture"
+        "quality": "Quality grade"
       },
       "values": {
-        "highest": "Highest",
-        "first": "1st grade",
-        "second": "2nd grade",
-        "thirdIndustrial": "3rd grade, industrial",
-        "gPerKg": "{n} g/kg"
+        "highest": "Highest"
       },
       "priceNote": "We do not publish prices: rates change with crop availability. Send an inquiry and we reply with a current quote within one business day.",
       "qualityTitle": "Quality and certificates",
@@ -491,10 +469,10 @@
     },
     "groups": {
       "raisins": {
-        "title": "Bulk Raisins & Sultanas Wholesale – Uzbekistan | Nomad Agro",
-        "description": "Buy raisins in bulk from Uzbekistan: golden, sultana, black and Soyaki raisins in 13 grades and sizes, packed in 5 or 10 kg boxes. Request a wholesale quote.",
-        "h1": "Raisins & Sultanas Wholesale from Uzbekistan",
-        "intro": "Nomad Agro exports raisins and sultanas from Uzbekistan in bulk. The range covers 13 grades and sizes: golden raisins, sultana raisins, black sun-dried raisins and Soyaki raisins, from industrial grade to the highest grade. All are packed in 5 or 10 kg boxes for importers, wholesalers and food manufacturers.",
+        "title": "Bulk Raisins Wholesale from Uzbekistan | Nomad Agro",
+        "description": "Buy raisins in bulk from Uzbekistan: golden, Soyaki, Kunaki black and Red Thompson raisins, highest grade, in 5 or 10 kg boxes. Request a wholesale quote.",
+        "h1": "Raisins Wholesale from Uzbekistan",
+        "intro": "Nomad Agro exports raisins from Uzbekistan in bulk. The range covers eight types and sizes, all of the highest grade: Red Thompson raisins, golden raisins (standard and Jumbo), Soyaki raisins in three sizes and Kunaki black raisins in two sizes. All are packed in 5 or 10 kg boxes for importers, wholesalers and food manufacturers.",
         "specNote": "Foreign material: absent in all grades.",
         "extra": {
           "title": "Raisins vs sultanas: sultana, golden, black and Soyaki explained",
@@ -503,7 +481,7 @@
         "faq": [
           {
             "question": "Which raisin varieties does Nomad Agro supply?",
-            "answer": "Thirteen grades: black-red industrial raisins, black raisins in four sizes, Soyaki raisins in four sizes, sultana raisins (standard and calibrated) and golden raisins in two sizes."
+            "answer": "Eight, all of the highest grade: Red Thompson (280–330 pieces per 100 g), golden raisins in standard (280–300) and Jumbo (120–130) sizes, Soyaki raisins in three sizes (170, 120–130 and 100) and Kunaki black raisins in two sizes (300–400 and 200–220)."
           }
         ],
         "origin": "The grapes for our raisins are grown in the Samarkand, Kashkadarya and Surkhandarya regions of Uzbekistan.",
@@ -520,18 +498,18 @@
           "Metal detection and X-ray inspection",
           "Packing"
         ],
-        "harvest": "Grapes are picked and dried between August and October, so new-crop raisins arrive in autumn. Sultana and black raisins keep for 12 months and golden raisins for 24 months, provided the temperature is right: golden at 0 to +5 °C, Soyaki at +10 to +16 °C, sultana at +10 to +18 °C."
+        "harvest": "Grapes are picked and dried between August and October, so new-crop raisins arrive in autumn. Black raisins, Soyaki included, keep for 12 months at +10 to +16 °C, and golden raisins for 24 months at 0 to +5 °C."
       },
       "apricots": {
         "title": "Bulk Dried Apricots Wholesale – Uzbekistan | Nomad Agro",
-        "description": "Wholesale dried apricots from Uzbekistan in bulk: Subhana and Handak varieties and a confectionery grade, in highest and 1st grade. Request a wholesale quote.",
+        "description": "Wholesale dried apricots from Uzbekistan in bulk: natural (unsulphured) Subhana, Limonka and Isfarak, highest grade, sizes No. 1 and No. 5. Request a wholesale quote.",
         "h1": "Dried Apricots Wholesale from Uzbekistan",
-        "intro": "Nomad Agro exports dried apricots from Uzbekistan in bulk. We supply Subhana apricots in two sizes, Handak apricots and a grade for confectionery and bakery use, in highest and 1st grade. Moisture is 17–24%.",
-        "specNote": "Foreign material: absent in all grades.",
+        "intro": "Nomad Agro exports dried apricots from Uzbekistan in bulk. We supply three varieties, all of the highest grade: natural Subhana, dried without sulphur dioxide, and Limonka, both in size No. 1, and Isfarak in size No. 5. Moisture is 17–24%.",
+        "specNote": "Sizes follow the scale from No. 1 (36 mm) to No. 6 (26 mm). Foreign material: absent in all grades.",
         "faq": [
           {
             "question": "Are your dried apricots sulphured?",
-            "answer": "Yes, our standard dried apricots are treated with sulphur dioxide (SO2), below 2000 ppm. We also supply apricots dried without sulphur dioxide; ask for them in your inquiry."
+            "answer": "Our orange apricots, Limonka and Isfarak, are treated with sulphur dioxide (SO2), below 2000 ppm, which keeps their colour. The natural Subhana is dried without sulphur dioxide, so it turns dark brown."
           }
         ],
         "origin": "The apricots for our dried apricots are grown in the Fergana, Namangan, Andijan and Jizzakh regions of Uzbekistan.",
@@ -549,14 +527,14 @@
       },
       "prunes": {
         "title": "Bulk Prunes Wholesale from Uzbekistan | Nomad Agro",
-        "description": "Buy prunes in bulk from Uzbekistan: whole pitted prunes, Grade A, count 70/80, in Spain, Hungarian and Balonchik types. Request a wholesale quote.",
+        "description": "Buy prunes in bulk from Uzbekistan: Hungarian-type prunes, whole and pitted, size 80/90, highest grade, in 5 or 10 kg boxes. Request a wholesale quote.",
         "h1": "Prunes Wholesale from Uzbekistan",
-        "intro": "Nomad Agro exports prunes from Uzbekistan in bulk. We supply whole, pitted prunes in three types, Spain, Hungarian and Balonchik, in Grade A, count 70/80, with moisture up to 24%, for wholesalers and food manufacturers.",
+        "intro": "Nomad Agro exports prunes from Uzbekistan in bulk. We supply Hungarian-type prunes, whole and pitted, of the highest grade, in size 80/90 and with moisture up to 24%, for wholesalers and food manufacturers.",
         "specNote": "Infestation and foreign material: not found.",
         "faq": [
           {
-            "question": "Which types of prunes do you supply?",
-            "answer": "Three: Spain type, Hungarian type and Balonchik. We mostly supply whole, pitted prunes (prunes with stones on request), Grade A, count 70/80, with moisture up to 24%."
+            "question": "Which prunes do you supply?",
+            "answer": "Hungarian-type prunes, whole and pitted, highest grade, size 80/90, with moisture up to 24%."
           }
         ],
         "origin": "The plums for our prunes are grown in the Samarkand, Tashkent and Fergana regions of Uzbekistan.",
@@ -575,14 +553,14 @@
       },
       "walnuts": {
         "title": "Walnut Kernels Wholesale from Uzbekistan | Nomad Agro",
-        "description": "Wholesale walnut kernels from Uzbekistan in bulk: butterfly, white and amber peeled walnuts. Request a wholesale quote and specification sheet.",
+        "description": "Wholesale walnut kernels from Uzbekistan in bulk: butterfly 100%, 70/30 and amber 80/20, highest grade. Request a wholesale quote and specification sheet.",
         "h1": "Walnut Kernels Wholesale from Uzbekistan",
-        "intro": "Nomad Agro exports walnut kernels from Uzbekistan in bulk. We supply peeled walnuts in three grades: butterfly, white and amber.",
+        "intro": "Nomad Agro exports walnut kernels from Uzbekistan in bulk. We supply peeled walnuts in three grades, all of the highest quality: butterfly (100%), 70/30 and amber (80/20).",
         "specNote": "Mould and admixture: not allowed in any grade.",
         "faq": [
           {
             "question": "Which walnut kernel grades do you supply?",
-            "answer": "Three: butterfly (100%), white (70% / 30%) and amber (60% / 40%)."
+            "answer": "Three, all of the highest grade: butterfly (100%), 70% / 30% and amber (80% / 20%)."
           }
         ],
         "origin": "Our walnuts are grown in the Tashkent, Samarkand, Surkhandarya and Jizzakh regions of Uzbekistan.",
@@ -602,15 +580,14 @@
         "harvest": "Walnuts are harvested in September and October, and we start processing the new crop as soon as it comes in. Kernels keep for 12 months when stored correctly."
       },
       "peanuts": {
-        "title": "Peanut Kernels Wholesale from Uzbekistan | Nomad Agro",
-        "description": "Wholesale peanuts from Uzbekistan in bulk: in-shell peanuts, peanut kernels 50/60 and 60/70, and an oil grade. Request a wholesale quote and spec sheet.",
-        "h1": "Peanuts & Peanut Kernels Wholesale from Uzbekistan",
-        "intro": "Nomad Agro exports peanuts from Uzbekistan in bulk. We supply in-shell peanuts, peanut kernels in counts 50/60 and 60/70 per ounce, and a 3rd-grade mixed kernel for oil production. Moisture is 6–7%.",
-        "specNote": "Foreign material and mould: absent in all grades.",
+        "title": "Roasted Peanuts Wholesale from Uzbekistan | Nomad Agro",
+        "description": "Wholesale roasted peanut kernels from Uzbekistan in bulk: highest grade, size 6+, packed in 5 or 10 kg boxes. Request a wholesale quote and spec sheet.",
+        "h1": "Roasted Peanuts Wholesale from Uzbekistan",
+        "intro": "Nomad Agro exports peanuts from Uzbekistan in bulk. We supply roasted peanut kernels of the highest grade, size 6+, packed in 5 or 10 kg boxes for wholesalers and food manufacturers.",
         "faq": [
           {
-            "question": "What peanut sizes do you supply?",
-            "answer": "In-shell peanuts (1st grade), kernels in counts 50/60 and 60/70 per ounce, and a 3rd-grade mixed kernel for oil production."
+            "question": "Which peanuts do you supply?",
+            "answer": "Roasted peanut kernels, highest grade, size 6+."
           }
         ],
         "origin": "Our peanuts are grown in the Samarkand, Surkhandarya and Tashkent regions of Uzbekistan.",
@@ -624,7 +601,19 @@
           "Metal detection",
           "Packing"
         ],
-        "harvest": "Peanuts are harvested in September and October. In-shell peanuts and kernels keep for 12 months when stored correctly."
+        "harvest": "Peanuts are harvested in September and October. Peanut kernels keep for 12 months when stored correctly."
+      },
+      "almonds": {
+        "title": "Almond Kernels Wholesale from Uzbekistan | Nomad Agro",
+        "description": "Wholesale shelled almonds from Uzbekistan in bulk: almond kernels of the highest grade, size 12+, in 5 or 10 kg boxes. Request a wholesale quote and spec sheet.",
+        "h1": "Almond Kernels Wholesale from Uzbekistan",
+        "intro": "Nomad Agro exports almonds from Uzbekistan in bulk. We supply shelled almond kernels of the highest grade, size 12+, packed in 5 or 10 kg boxes for importers, wholesalers and food manufacturers.",
+        "faq": [
+          {
+            "question": "Which almonds do you supply?",
+            "answer": "Shelled almond kernels, highest grade, size 12+. Send an inquiry for the specification sheet and a current quote."
+          }
+        ]
       }
     }
   }
