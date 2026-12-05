@@ -6,10 +6,16 @@
 
 // Product photos live in public/images/products/<id>.webp. next/image responses are cached
 // by browsers for 31 days (minimumCacheTTL in next.config.ts), so a photo replaced under the
-// same URL stays stale for returning visitors. When the photos change again, move them to a
-// new folder, update this constant and add a redirect from the old folder in next.config.ts.
+// same URL stays stale for returning visitors. To replace one photo, save it as <id>-v<N>.webp,
+// delete the old file and set PHOTO_VERSION[id] = N below.
 export const PRODUCT_IMAGE_DIR = '/images/products'
-export const productImage = (id: string) => `${PRODUCT_IMAGE_DIR}/${id}.webp`
+const PHOTO_VERSION: Partial<Record<string, number>> = {
+  apricotLimonka: 2,
+}
+export const productImage = (id: string) => {
+  const v = PHOTO_VERSION[id]
+  return `${PRODUCT_IMAGE_DIR}/${id}${v ? `-v${v}` : ''}.webp`
+}
 
 export type SpecLabel = 'grade' | 'packaging'
 
