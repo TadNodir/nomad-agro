@@ -94,6 +94,14 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href={localePath(locale, '/import-guide')}
+                  className="text-stone hover:text-cream text-sm transition-colors duration-150"
+                >
+                  {t('importGuide')}
+                </Link>
+              </li>
             </ul>
           </div>
 

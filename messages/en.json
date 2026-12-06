@@ -234,7 +234,8 @@
       "peanutRoasted": "Roasted Peanut Kernels",
       "almondKernel": "Almond Kernels, Shelled"
     },
-    "requestSpec": "Request spec sheet"
+    "requestSpec": "Request spec sheet",
+    "guideNote": "Buying from Uzbekistan for the first time? Read our buyer's guide."
   },
   "contact": {
     "title": "Get in Touch",
@@ -289,7 +290,8 @@
     "privacyNote": "B2B Wholesale Exporter · Tashkent, Uzbekistan",
     "registration": "TIN: 307 699 304",
     "poweredBy": "Powered by IO Projects",
-    "privacyLink": "Privacy Policy"
+    "privacyLink": "Privacy Policy",
+    "importGuide": "Import guide"
   },
   "cta": {
     "requestQuote": "Request a Quote",
@@ -466,7 +468,8 @@
       "processTitle": "How we process it",
       "packTitle": "Packaging and private label",
       "packText": "Bulk cartons of 5 or 10 kg, and retail packs of 500 g and 1 kg, including under your own brand (private label).",
-      "harvestTitle": "Harvest and shelf life"
+      "harvestTitle": "Harvest and shelf life",
+      "guideLink": "Buyer's guide: how to import dried fruit and nuts from Uzbekistan"
     },
     "groups": {
       "raisins": {
@@ -617,5 +620,174 @@
         ]
       }
     }
+  },
+  "importGuide": {
+    "title": "How to Import Dried Fruit & Nuts from Uzbekistan | Nomad Agro",
+    "description": "Buyer's guide to importing dried fruit and nuts from Uzbekistan: growing regions, harvest calendar, order steps, documents, quality checks and lead times.",
+    "breadcrumb": "Import guide",
+    "eyebrow": "Buyer's guide",
+    "h1": "How to Import Dried Fruit and Nuts from Uzbekistan: A Buyer's Guide",
+    "intro": "This guide is for importers, wholesalers and food manufacturers buying raisins, dried apricots, prunes or nuts from Uzbekistan for the first time. It covers where each product grows, when the new crop arrives, how an order runs, which documents to expect and what to check before you sign. Where the answer depends on your country or your order, we say so.",
+    "why": {
+      "title": "Where the products grow and when",
+      "text": "Dried fruit and nuts in Uzbekistan come from several regions: Samarkand, Kashkadarya and Surkhandarya in the south, Tashkent and Jizzakh, and the Fergana Valley in the east. Each product has its own regions and its own season, so the best time to buy differs from product to product.",
+      "columns": {
+        "product": "Product",
+        "regions": "Growing regions",
+        "harvest": "Harvest and drying",
+        "storage": "Shelf life and storage"
+      },
+      "rows": {
+        "raisins": {
+          "regions": "Samarkand, Kashkadarya, Surkhandarya",
+          "harvest": "August–October",
+          "storage": "Golden: 24 months at 0 to +5 °C. Black and Soyaki: 12 months at +10 to +16 °C"
+        },
+        "apricots": {
+          "regions": "Fergana, Namangan, Andijan, Jizzakh",
+          "harvest": "June–July",
+          "storage": "12 months at +5 to +16 °C, never above +20 °C"
+        },
+        "prunes": {
+          "regions": "Samarkand, Tashkent, Fergana",
+          "harvest": "August–September",
+          "storage": "12 months at 0 to +5 °C, away from light"
+        },
+        "walnuts": {
+          "regions": "Tashkent, Samarkand, Surkhandarya, Jizzakh",
+          "harvest": "September–October",
+          "storage": "12 months when stored correctly"
+        },
+        "peanuts": {
+          "regions": "Samarkand, Surkhandarya, Tashkent",
+          "harvest": "September–October",
+          "storage": "12 months when stored correctly"
+        },
+        "almonds": {
+          "regions": "On request",
+          "harvest": "On request",
+          "storage": "On request"
+        }
+      },
+      "note": "Values from our specification sheets and our own records. New-crop stock is available as soon as the fruit is dried."
+    },
+    "steps": {
+      "title": "How an order works, step by step",
+      "items": [
+        {
+          "title": "Send an inquiry",
+          "text": "Tell us the product, size or caliber, quantity, packing and destination country. We reply with a current quote within one business day. We do not publish prices, because they change with the crop."
+        },
+        {
+          "title": "Check the specification sheet",
+          "text": "We send the specification sheet for the product you chose: size, moisture, defects and food safety limits. Ask us about samples at this stage, and we confirm what we can send for your product and destination."
+        },
+        {
+          "title": "Agree the terms",
+          "text": "Grade, size, packing, quantity, price, delivery and payment terms are fixed in a contract before production starts."
+        },
+        {
+          "title": "Processing and packing",
+          "text": "The goods are cleaned, sized, optically sorted and passed through metal detection, then packed in 5 or 10 kg cartons or in your retail packs. Every batch is inspected for grade, cleanliness and moisture before shipment."
+        },
+        {
+          "title": "Export documents",
+          "text": "We prepare the export documents, including the phytosanitary certificate, and coordinate the logistics."
+        },
+        {
+          "title": "Shipment",
+          "text": "Most orders leave our warehouse 7 to 15 days after confirmation, depending on the products, the packing and the volume."
+        }
+      ]
+    },
+    "documents": {
+      "title": "Documents for import",
+      "text": "Every shipment from us travels with a phytosanitary certificate. Which other documents your customs needs depends on your country, so include the destination in your inquiry and we confirm the full set with the quote. For dried fruit and nuts, importers usually work with:",
+      "items": [
+        "Commercial invoice",
+        "Packing list",
+        "Phytosanitary certificate",
+        "Certificate of origin",
+        "Transport document: bill of lading, CMR or rail waybill, depending on the route",
+        "Laboratory results for the batch (certificate of analysis)"
+      ],
+      "gsp": "Importing into the EU: Uzbekistan is a beneficiary of the EU's GSP+ scheme, under which many products enter with reduced or zero customs duty when a valid proof of origin comes with the goods. Ask us which origin documents we can provide for your market.",
+      "route": "Uzbekistan has no sea coast, so shipments travel by truck or rail, and for sea freight by rail to a port first. We agree the route and the transit time with you when we quote."
+    },
+    "quality": {
+      "title": "What to check before you buy",
+      "intro": "Ask any supplier for these points in writing, per product and ideally per batch. Next to each one are our own values from our specification sheets.",
+      "items": [
+        {
+          "name": "Size or count",
+          "text": "Raisins are graded by pieces per 100 g, dried apricots by size number (No. 1 is 36 mm, No. 6 is 26 mm), prunes and nuts by size or count. Put the exact range in the contract."
+        },
+        {
+          "name": "Moisture",
+          "text": "Too dry and the fruit is hard; too moist and it can ferment or grow mould. Ours: Soyaki raisins 15–18%, golden raisins up to 16%, dried apricots 17–24%, prunes up to 24%."
+        },
+        {
+          "name": "Sulphur dioxide (SO2)",
+          "text": "Golden raisins and orange dried apricots are treated with SO2 to keep their colour. Our orange apricots stay below 2000 ppm. Our natural Subhana apricots and our black raisins are not sulphured."
+        },
+        {
+          "name": "Aflatoxins and ochratoxin A",
+          "text": "These mould toxins are one of the most common reasons dried fruit and nuts are stopped at EU borders, so ask for lab results. In our specification sheets, aflatoxin B1 is not detected in raisins and dried apricots."
+        },
+        {
+          "name": "Pesticide residues and heavy metals",
+          "text": "Residues must stay within your market's limits (in the EU, Regulation (EC) No 396/2005). Our specification sheets set maximums of cadmium < 0.03 mg/kg, mercury < 0.01 mg/kg and arsenic < 0.02 mg/kg."
+        },
+        {
+          "name": "Foreign material, insects and microbiology",
+          "text": "Ours: no infestation, foreign material or live insects; Salmonella not detected."
+        },
+        {
+          "name": "Food safety certification",
+          "text": "We work under ISO 22000:2018 (certificate No. 12.25.77812.99182.I, First Quality Certification) and HACCP. The facility is FDA registered, and we are an approved exporter to China."
+        }
+      ],
+      "note": "Full specification sheets for each product are available on request."
+    },
+    "packaging": {
+      "title": "Packaging and private label",
+      "text": "Bulk goods ship in food-grade cartons of 5 or 10 kg. We also pack retail bags of 500 g and 1 kg, including under your own brand (private label). Tell us your packing in the inquiry, because it affects the lead time."
+    },
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "question": "Can I get samples before I order?",
+        "answer": "Ask us when you send your inquiry. We confirm what we can send for your product and destination."
+      },
+      {
+        "question": "How long does it take from order to shipment?",
+        "answer": "Most orders leave our warehouse 7 to 15 days after confirmation. The exact time depends on the products, the packing and the volume; the transit time depends on the route."
+      },
+      {
+        "question": "Which documents come with the goods?",
+        "answer": "Every shipment has a phytosanitary certificate, and we prepare the export documents. We confirm the full set for your country with the quote."
+      },
+      {
+        "question": "When is the new crop available?",
+        "answer": "Dried apricots come first, in June and July. Raisins follow from August to October, prunes in August and September, walnuts and peanuts in September and October. New-crop stock is available as soon as it is dried."
+      },
+      {
+        "question": "Why don't you publish prices?",
+        "answer": "Prices change with the crop and the market. Send us the product, size, quantity and destination, and we reply with a current quote within one business day."
+      },
+      {
+        "question": "Can you pack under our brand?",
+        "answer": "Yes. Besides 5 and 10 kg cartons, we pack 500 g and 1 kg retail bags, also under your own brand."
+      },
+      {
+        "question": "Are your dried apricots sulphured?",
+        "answer": "Our orange dried apricots (Subhana, Limonka and Isfarak) are treated with sulphur dioxide, below 2000 ppm. Our natural Subhana is dried without it, so it is dark brown."
+      }
+    ],
+    "productsTitle": "Products in this guide",
+    "productsText": "Grades, sizes and packaging for each product:",
+    "ctaTitle": "Ready to ask for a quote?",
+    "ctaText": "Send us the product, size, quantity and destination. We reply within one business day.",
+    "contactsLink": "Contact us"
   }
 }

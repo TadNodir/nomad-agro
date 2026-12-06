@@ -86,6 +86,12 @@ export default async function CatalogPage({ params }: { params: Promise<{ locale
           <div>
             <h2 className="font-serif text-lg font-semibold text-soil">{t('download')}</h2>
             <p className="text-bark text-sm mt-1">{t('downloadNote')}</p>
+            <Link
+              href={localePath(locale, '/import-guide')}
+              className="inline-block text-sm font-semibold text-brand-green hover:text-brand-green-hover mt-2"
+            >
+              {t('guideNote')}
+            </Link>
           </div>
           <div className="flex gap-3 flex-wrap">
             <a

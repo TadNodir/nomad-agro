@@ -234,7 +234,8 @@
       "peanutRoasted": "Qovurilgan yeryongʻoq magʻzi",
       "almondKernel": "Tozalangan bodom magʻzi"
     },
-    "requestSpec": "Spetsifikatsiyani soʻrash"
+    "requestSpec": "Spetsifikatsiyani soʻrash",
+    "guideNote": "Oʻzbekistondan birinchi marta xarid qilyapsizmi? Xaridor uchun qoʻllanmamizni oʻqing."
   },
   "contact": {
     "title": "Biz bilan bogʻlaning",
@@ -289,7 +290,8 @@
     "privacyNote": "B2B Ulgurji Eksportchi · Toshkent, Oʻzbekiston",
     "registration": "STIR: 307 699 304",
     "poweredBy": "Sayt IO Projects tomonidan ishlab chiqilgan",
-    "privacyLink": "Maxfiylik siyosati"
+    "privacyLink": "Maxfiylik siyosati",
+    "importGuide": "Import qoʻllanmasi"
   },
   "cta": {
     "requestQuote": "Narx soʻrash",
@@ -466,7 +468,8 @@
       "processTitle": "Qanday qayta ishlaymiz",
       "packTitle": "Qadoqlash va xususiy brend",
       "packText": "5 yoki 10 kg li qutilar, shuningdek 500 g va 1 kg li qadoqlar, jumladan sizning brendingiz ostida (private label).",
-      "harvestTitle": "Hosil va saqlash muddati"
+      "harvestTitle": "Hosil va saqlash muddati",
+      "guideLink": "Xaridor uchun qoʻllanma: Oʻzbekistondan quritilgan meva va yongʻoqni qanday import qilish"
     },
     "groups": {
       "raisins": {
@@ -617,5 +620,174 @@
         ]
       }
     }
+  },
+  "importGuide": {
+    "title": "Oʻzbekistondan quritilgan meva va yongʻoq importi | Nomad Agro",
+    "description": "Oʻzbekistondan quritilgan meva va yongʻoqni qanday import qilish: yetishtirish hududlari, hosil taqvimi, buyurtma bosqichlari, hujjatlar va sifat nazorati.",
+    "breadcrumb": "Import qoʻllanmasi",
+    "eyebrow": "Xaridor uchun qoʻllanma",
+    "h1": "Oʻzbekistondan quritilgan meva va yongʻoqni qanday import qilish mumkin: xaridor uchun qoʻllanma",
+    "intro": "Bu qoʻllanma Oʻzbekistondan mayiz, quritilgan oʻrik, quritilgan olxoʻri yoki yongʻoqni birinchi marta xarid qilayotgan importchilar, ulgurji kompaniyalar va oziq-ovqat ishlab chiqaruvchilar uchun. Unda har bir mahsulot qayerda yetishtirilishi, yangi hosil qachon chiqishi, buyurtma qanday kechishi, qanday hujjatlar kerakligi va shartnomani imzolashdan oldin nimalarni tekshirish kerakligi yozilgan. Javob mamlakatingiz yoki buyurtmangizga bogʻliq boʻlgan joylarda buni ochiq aytamiz.",
+    "why": {
+      "title": "Mahsulotlar qayerda yetishtiriladi va hosil qachon yigʻiladi",
+      "text": "Oʻzbekistonda quritilgan meva va yongʻoq bir nechta hududda yetishtiriladi: janubda — Samarqand, Qashqadaryo va Surxondaryo viloyatlarida, shuningdek Toshkent va Jizzax viloyatlarida hamda sharqdagi Fargʻona vodiysida. Har bir mahsulotning oʻz hududi va oʻz mavsumi bor, shuning uchun xarid qilish uchun eng qulay vaqt ham har xil.",
+      "columns": {
+        "product": "Mahsulot",
+        "regions": "Yetishtirish hududlari",
+        "harvest": "Yigʻim va quritish",
+        "storage": "Saqlash muddati va sharoiti"
+      },
+      "rows": {
+        "raisins": {
+          "regions": "Samarqand, Qashqadaryo, Surxondaryo",
+          "harvest": "avgust–oktyabr",
+          "storage": "Oltin mayiz: 0…+5 °C da 24 oy. Qora mayiz va soyaki: +10…+16 °C da 12 oy"
+        },
+        "apricots": {
+          "regions": "Fargʻona, Namangan, Andijon, Jizzax",
+          "harvest": "iyun–iyul",
+          "storage": "+5…+16 °C da 12 oy, +20 °C dan yuqori boʻlmasligi kerak"
+        },
+        "prunes": {
+          "regions": "Samarqand, Toshkent, Fargʻona",
+          "harvest": "avgust–sentyabr",
+          "storage": "0…+5 °C da, qorongʻi joyda 12 oy"
+        },
+        "walnuts": {
+          "regions": "Toshkent, Samarqand, Surxondaryo, Jizzax",
+          "harvest": "sentyabr–oktyabr",
+          "storage": "Toʻgʻri saqlanganda 12 oy"
+        },
+        "peanuts": {
+          "regions": "Samarqand, Surxondaryo, Toshkent",
+          "harvest": "sentyabr–oktyabr",
+          "storage": "Toʻgʻri saqlanganda 12 oy"
+        },
+        "almonds": {
+          "regions": "Soʻrov boʻyicha",
+          "harvest": "Soʻrov boʻyicha",
+          "storage": "Soʻrov boʻyicha"
+        }
+      },
+      "note": "Maʼlumotlar spetsifikatsiyalarimiz va oʻz hisobimizdan olingan. Yangi hosil mahsuloti quritilgandan soʻng darhol mavjud boʻladi."
+    },
+    "steps": {
+      "title": "Buyurtma qanday kechadi: bosqichma-bosqich",
+      "items": [
+        {
+          "title": "Soʻrov yuboring",
+          "text": "Mahsulot, oʻlcham yoki kalibr, hajm, qadoqlash va yetkazib berish mamlakatini koʻrsating. Biz bir ish kuni ichida joriy narx bilan javob beramiz. Narxlarni eʼlon qilmaymiz, chunki ular hosilga qarab oʻzgaradi."
+        },
+        {
+          "title": "Spetsifikatsiyani tekshiring",
+          "text": "Tanlangan mahsulot spetsifikatsiyasini yuboramiz: oʻlcham, namlik, nuqsonlar va xavfsizlik koʻrsatkichlari. Namunalar haqida shu bosqichda soʻrang — mahsulotingiz va mamlakatingiz uchun nimani yubora olishimizni tasdiqlaymiz."
+        },
+        {
+          "title": "Shartlarni kelishing",
+          "text": "Nav, oʻlcham, qadoqlash, hajm, narx, yetkazib berish va toʻlov shartlari ishlab chiqarish boshlanishidan oldin shartnomada belgilanadi."
+        },
+        {
+          "title": "Qayta ishlash va qadoqlash",
+          "text": "Mahsulot tozalanadi, kalibrlanadi, optik saralashdan va metall detektoridan oʻtkaziladi, soʻng 5 yoki 10 kg li qutilarga yoki sizning chakana qadogʻingizga qadoqlanadi. Har bir partiya joʻnatishdan oldin nav, tozalik va namlik boʻyicha tekshiriladi."
+        },
+        {
+          "title": "Eksport hujjatlari",
+          "text": "Eksport hujjatlarini, jumladan fitosanitar sertifikatni tayyorlaymiz va logistikani muvofiqlashtiramiz."
+        },
+        {
+          "title": "Joʻnatish",
+          "text": "Aksariyat buyurtmalar tasdiqlangandan soʻng 7–15 kun ichida omborimizdan joʻnatiladi — mahsulot, qadoqlash va hajmga qarab."
+        }
+      ]
+    },
+    "documents": {
+      "title": "Import uchun hujjatlar",
+      "text": "Har bir joʻnatmamiz fitosanitar sertifikat bilan yuboriladi. Bojxonangiz uchun yana qanday hujjatlar kerakligi mamlakatingizga bogʻliq, shuning uchun soʻrovda manzil mamlakatini koʻrsating — toʻliq hujjatlar toʻplamini narx bilan birga tasdiqlaymiz. Quritilgan meva va yongʻoq uchun importchilar odatda quyidagi hujjatlar bilan ishlaydi:",
+      "items": [
+        "Tijorat invoysi",
+        "Qadoqlash roʻyxati (packing list)",
+        "Fitosanitar sertifikat",
+        "Kelib chiqish sertifikati",
+        "Transport hujjati: konosament, CMR yoki temir yoʻl yuk xati — marshrutga qarab",
+        "Partiyaning laboratoriya natijalari (tahlil sertifikati)"
+      ],
+      "gsp": "Yevropa Ittifoqiga import: Oʻzbekiston Yevropa Ittifoqining GSP+ tizimi benefitsiari hisoblanadi. Bu tizimda yuk bilan birga haqiqiy kelib chiqish tasdigʻi berilsa, koʻplab tovarlar pasaytirilgan yoki nol bojxona boji bilan olib kiriladi. Bozoringiz uchun qanday kelib chiqish hujjatlarini taqdim eta olishimizni bizdan soʻrang.",
+      "route": "Oʻzbekistonning dengizga chiqish yoʻli yoʻq, shuning uchun yuklar avtomobil yoki temir yoʻl orqali, dengiz tashuvida esa avval temir yoʻl orqali portgacha boradi. Marshrut va yoʻldagi muddatni narx bilan birga siz bilan kelishamiz."
+    },
+    "quality": {
+      "title": "Xarid qilishdan oldin nimani tekshirish kerak",
+      "intro": "Har qanday yetkazib beruvchidan bu koʻrsatkichlarni yozma ravishda soʻrang — har bir mahsulot, iloji boʻlsa har bir partiya boʻyicha. Yonida spetsifikatsiyalarimizdagi oʻz qiymatlarimiz keltirilgan.",
+      "items": [
+        {
+          "name": "Oʻlcham yoki kalibr",
+          "text": "Mayiz 100 g dagi dona soni, quritilgan oʻrik oʻlcham raqami (№1 — 36 mm, №6 — 26 mm), quritilgan olxoʻri va yongʻoqlar oʻlcham yoki soni boʻyicha kalibrlanadi. Aniq oraliqni shartnomada belgilang."
+        },
+        {
+          "name": "Namlik",
+          "text": "Juda quruq mahsulot qattiq boʻladi, juda nam mahsulot esa achishi yoki mogʻorlashi mumkin. Bizda: soyaki mayizi 15–18%, oltin mayiz 16% gacha, quritilgan oʻrik 17–24%, quritilgan olxoʻri 24% gacha."
+        },
+        {
+          "name": "Oltingugurt dioksidi (SO2)",
+          "text": "Oltin mayiz va toʻq sariq quritilgan oʻrikka rangini saqlash uchun SO2 bilan ishlov beriladi. Bizning toʻq sariq oʻrigimizda — 2000 ppm dan kam. Tabiiy Subhana oʻrigi va qora mayizimizga oltingugurt bilan ishlov berilmaydi."
+        },
+        {
+          "name": "Aflatoksinlar va oxratoksin A",
+          "text": "Bu mogʻor zamburugʻi toksinlari quritilgan meva va yongʻoqlar YeI chegarasida toʻxtatilishining eng koʻp uchraydigan sabablaridan biri, shuning uchun laboratoriya natijalarini soʻrang. Spetsifikatsiyalarimizda mayiz va quritilgan oʻrikda aflatoksin B1 aniqlanmagan."
+        },
+        {
+          "name": "Pestitsid qoldiqlari va ogʻir metallar",
+          "text": "Qoldiqlar bozoringiz meʼyorlariga mos boʻlishi kerak (YeIda — (EC) 396/2005-sonli Reglament). Spetsifikatsiyalarimizda maksimal darajalar belgilangan: kadmiy < 0,03 mg/kg, simob < 0,01 mg/kg, mishyak < 0,02 mg/kg."
+        },
+        {
+          "name": "Begona aralashmalar, zararkunandalar va mikrobiologiya",
+          "text": "Bizda: zararkunandalar bilan zararlanish, begona aralashmalar va tirik hasharotlar aniqlanmagan; salmonella aniqlanmagan."
+        },
+        {
+          "name": "Oziq-ovqat xavfsizligi sertifikatlari",
+          "text": "Biz ISO 22000:2018 (sertifikat № 12.25.77812.99182.I, First Quality Certification) va HACCP boʻyicha ishlaymiz. Ishlab chiqarish FDA da roʻyxatdan oʻtgan va biz Xitoyga ruxsat etilgan eksportchimiz."
+        }
+      ],
+      "note": "Har bir mahsulot boʻyicha toʻliq spetsifikatsiyalar — soʻrov boʻyicha."
+    },
+    "packaging": {
+      "title": "Qadoqlash va xususiy brend",
+      "text": "Ulgurji partiyalar 5 yoki 10 kg li, oziq-ovqat uchun moʻljallangan karton qutilarda joʻnatiladi. Shuningdek, 500 g va 1 kg li chakana paketlarga, jumladan sizning brendingiz ostida (private label) qadoqlaymiz. Qadoqlashni soʻrovda koʻrsating — joʻnatish muddati shunga bogʻliq."
+    },
+    "faqTitle": "Koʻp beriladigan savollar",
+    "faq": [
+      {
+        "question": "Buyurtmadan oldin namuna olish mumkinmi?",
+        "answer": "Soʻrov yuborganingizda bu haqda soʻrang. Mahsulotingiz va mamlakatingiz uchun nimani yubora olishimizni tasdiqlaymiz."
+      },
+      {
+        "question": "Buyurtmadan joʻnatishgacha qancha vaqt ketadi?",
+        "answer": "Aksariyat buyurtmalar tasdiqlangandan soʻng 7–15 kun ichida omborimizdan joʻnatiladi. Aniq muddat mahsulot, qadoqlash va hajmga, yoʻldagi vaqt esa marshrutga bogʻliq."
+      },
+      {
+        "question": "Yuk bilan qanday hujjatlar beriladi?",
+        "answer": "Har bir joʻnatma fitosanitar sertifikat bilan yuboriladi, eksport hujjatlarini oʻzimiz tayyorlaymiz. Mamlakatingiz uchun toʻliq toʻplamni narx bilan birga tasdiqlaymiz."
+      },
+      {
+        "question": "Yangi hosil qachon chiqadi?",
+        "answer": "Birinchi boʻlib, iyun va iyulda quritilgan oʻrik chiqadi. Keyin mayiz — avgustdan oktyabrgacha, quritilgan olxoʻri — avgust va sentyabrda, yongʻoq va yeryongʻoq — sentyabr va oktyabrda. Yangi hosil mahsuloti quritilgandan soʻng darhol mavjud boʻladi."
+      },
+      {
+        "question": "Nega narxlarni eʼlon qilmaysiz?",
+        "answer": "Narxlar hosil va bozorga qarab oʻzgaradi. Mahsulot, oʻlcham, hajm va manzil mamlakatini yuboring — bir ish kuni ichida joriy narx bilan javob beramiz."
+      },
+      {
+        "question": "Mahsulotni bizning brendimiz ostida qadoqlay olasizmi?",
+        "answer": "Ha. 5 va 10 kg li qutilardan tashqari 500 g va 1 kg li chakana paketlarga, jumladan sizning brendingiz ostida qadoqlaymiz."
+      },
+      {
+        "question": "Quritilgan oʻrigingizga oltingugurt bilan ishlov berilganmi?",
+        "answer": "Toʻq sariq quritilgan oʻrigimizga (Subhana, Limonka va Isfarak) oltingugurt dioksidi bilan ishlov berilgan, miqdori 2000 ppm dan kam. Tabiiy Subhana usiz quritiladi, shuning uchun u toʻq jigarrang boʻladi."
+      }
+    ],
+    "productsTitle": "Qoʻllanmadagi mahsulotlar",
+    "productsText": "Har bir mahsulot boʻyicha navlar, oʻlchamlar va qadoqlash:",
+    "ctaTitle": "Narx soʻrashga tayyormisiz?",
+    "ctaText": "Mahsulot, oʻlcham, hajm va manzil mamlakatini yuboring. Bir ish kuni ichida javob beramiz.",
+    "contactsLink": "Biz bilan bogʻlanish"
   }
 }

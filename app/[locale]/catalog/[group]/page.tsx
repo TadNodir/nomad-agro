@@ -224,7 +224,14 @@ export default async function ProductGroupPage({ params }: { params: Params }) {
           </div>
           <div>
             <h2 className="font-serif text-display-sm font-semibold text-soil mb-4">{tShared('shippingTitle')}</h2>
-            <p className="text-bark text-base leading-relaxed">{tShared('shippingText')}</p>
+            <p className="text-bark text-base leading-relaxed mb-4">{tShared('shippingText')}</p>
+            <Link
+              href={localePath(locale, '/import-guide')}
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-green hover:text-brand-green-hover"
+            >
+              {tShared('guideLink')}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
       </Section>
