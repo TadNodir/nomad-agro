@@ -1,5 +1,5 @@
-// Single source of truth for the product range: the company's product list of 5 Dec 2026
-// (17 products, all highest grade). public/NOMAD_AGRO_PRODUCTS.pdf predates it.
+// Single source of truth for the product range: the company's product list of 5 Dec 2026,
+// updated 6 Dec 2026 (18 products, all highest grade). public/NOMAD_AGRO_PRODUCTS.pdf predates it.
 // Each card shows only two facts: grade / caliber and packaging.
 // Product names live in messages/*.json under catalog.items.<id>; labels under
 // catalog.specs; worded values under catalog.values.
@@ -85,9 +85,10 @@ export const CATALOG: CatalogCategory[] = [
       {
         id: 'apricots',
         products: [
+          product('apricotSubhana', sizeNo('1')),
           product('apricotSubhanaNatural', sizeNo('1')),
           product('apricotLimonka', sizeNo('1')),
-          product('apricotIsfarak', sizeNo('5')),
+          product('apricotIsfarak', sizeNo('3')),
         ],
       },
       {

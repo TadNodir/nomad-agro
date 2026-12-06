@@ -223,6 +223,7 @@
       "raisinSoyaki100": "Soyaki mayizi (100)",
       "raisinKunaki300": "Kunaki qora mayizi (300–400)",
       "raisinKunaki200": "Kunaki qora mayizi (200–220)",
+      "apricotSubhana": "Subhana quritilgan oʻrigi",
       "apricotSubhanaNatural": "Subhana quritilgan oʻrigi, tabiiy (oltingugurtsiz)",
       "apricotLimonka": "Limonka quritilgan oʻrigi",
       "apricotIsfarak": "Isfarak quritilgan oʻrigi",
@@ -502,14 +503,14 @@
       },
       "apricots": {
         "title": "Quritilgan oʻrik ulgurji, Oʻzbekistondan | Nomad Agro",
-        "description": "Oʻzbekistondan ulgurji quritilgan oʻrik: tabiiy (oltingugurtsiz) Subhana, Limonka va Isfarak — oliy nav, №1 va №5 oʻlchamlar. Ulgurji narxni soʻrang.",
+        "description": "Oʻzbekistondan ulgurji quritilgan oʻrik: Subhana (toʻq sariq va oltingugurtsiz tabiiy), Limonka va Isfarak — oliy nav, №1 va №3 oʻlchamlar. Ulgurji narxni soʻrang.",
         "h1": "Oʻzbekistondan ulgurji quritilgan oʻrik",
-        "intro": "Nomad Agro Oʻzbekistondan quritilgan oʻrikni katta hajmda eksport qiladi. Biz oliy navdagi uch xil quritilgan oʻrikni yetkazib beramiz: oltingugurt dioksidisiz quritilgan tabiiy Subhana va Limonka (ikkalasi №1 oʻlchamda) hamda Isfarak (№5 oʻlchamda). Namlik — 17–24%.",
+        "intro": "Nomad Agro Oʻzbekistondan quritilgan oʻrikni katta hajmda eksport qiladi. Biz oliy navdagi toʻrt xil quritilgan oʻrikni yetkazib beramiz: Subhana, oltingugurt dioksidisiz quritilgan tabiiy Subhana va Limonka (uchalasi №1 oʻlchamda) hamda Isfarak (№3 oʻlchamda). Namlik — 17–24%.",
         "specNote": "Oʻlchamlar №1 (36 mm) dan №6 (26 mm) gacha boʻlgan shkala boʻyicha. Begona aralashmalar: barcha navlarda yoʻq.",
         "faq": [
           {
             "question": "Quritilgan oʻrikka oltingugurt bilan ishlov berilganmi?",
-            "answer": "Toʻq sariq rangli quritilgan oʻrik — Limonka va Isfarak — oltingugurt dioksidi (SO2) bilan ishlov berilgan, miqdori 2000 ppm dan kam; shu tufayli rangi saqlanadi. Tabiiy Subhana oltingugurt dioksidisiz quritiladi, shuning uchun u toʻq jigarrang boʻladi."
+            "answer": "Toʻq sariq rangli quritilgan oʻrik — Subhana, Limonka va Isfarak — oltingugurt dioksidi (SO2) bilan ishlov berilgan, miqdori 2000 ppm dan kam; shu tufayli rangi saqlanadi. Tabiiy Subhana oltingugurt dioksidisiz quritiladi, shuning uchun u toʻq jigarrang boʻladi."
           }
         ],
         "origin": "Quritilgan oʻrigimiz uchun oʻrik Oʻzbekistonning Fargʻona, Namangan, Andijon va Jizzax viloyatlarida yetishtiriladi.",

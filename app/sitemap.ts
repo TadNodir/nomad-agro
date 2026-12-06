@@ -10,10 +10,10 @@ const LAST_MODIFIED: Record<string, string> = {
   '': '2026-12-05',
   '/about': '2026-11-21',
   '/reviews': '2026-11-19',
-  '/catalog': '2026-12-05',
+  '/catalog': '2026-12-06',
   '/contacts': '2026-11-30',
   '/privacy': '2026-11-30',
-  ...Object.fromEntries(PRODUCT_PAGES.map((p) => [`/catalog/${p.slug}`, '2026-12-05'])),
+  ...Object.fromEntries(PRODUCT_PAGES.map((p) => [`/catalog/${p.slug}`, '2026-12-06'])),
 }
 
 // No changefreq/priority: Google ignores both.
