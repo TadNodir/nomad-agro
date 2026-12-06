@@ -91,7 +91,7 @@ export default function Navbar() {
             </Link>
 
             {/* Desktop nav */}
-            <nav className="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+            <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1" aria-label="Main navigation">
               {NAV_LINKS.map(({ href, key }) => {
                 const fullHref = localePath(locale, href)
                 const isActive = path === href || (href !== '/' && path.startsWith(`${href}/`))
@@ -100,7 +100,7 @@ export default function Navbar() {
                     key={key}
                     href={fullHref}
                     className={cn(
-                      'relative px-3 py-2 text-sm font-medium rounded-lg transition-colors duration-150',
+                      'relative px-2 xl:px-3 py-2 text-sm font-medium rounded-lg whitespace-nowrap transition-colors duration-150',
                       'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green',
                       isLight
                         ? isActive
@@ -122,7 +122,7 @@ export default function Navbar() {
                         : undefined
                     }
                   >
-                    {t(key as 'home' | 'about' | 'reviews' | 'catalog' | 'contact')}
+                    {t(key as 'home' | 'about' | 'reviews' | 'catalog' | 'importGuide' | 'contact')}
                     {key === 'catalog' && <ChevronDown className="inline w-3.5 h-3.5 ml-1 -mt-0.5" aria-hidden="true" />}
                     {isActive && (
                       <motion.span
@@ -188,6 +188,7 @@ export default function Navbar() {
                 variant={isLight ? 'ghost' : 'primary'}
                 size="sm"
                 label={t('requestQuote')}
+                className="whitespace-nowrap"
               />
             </div>
 
@@ -242,7 +243,7 @@ export default function Navbar() {
                       )}
                       aria-current={isActive ? 'page' : undefined}
                     >
-                      {t(key as 'home' | 'about' | 'reviews' | 'catalog' | 'contact')}
+                      {t(key as 'home' | 'about' | 'reviews' | 'catalog' | 'importGuide' | 'contact')}
                     </Link>
                     {key === 'catalog' && (
                       <ul className="ml-4 mt-1 mb-2 border-l border-parchment pl-3">

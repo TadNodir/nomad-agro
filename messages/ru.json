@@ -4,6 +4,7 @@
     "about": "О нас",
     "reviews": "Отзывы",
     "catalog": "Каталог",
+    "importGuide": "Гид по импорту",
     "contact": "Контакты",
     "requestQuote": "Запросить цену",
     "menu": "Меню",
@@ -290,8 +291,7 @@
     "privacyNote": "B2B Оптовый экспортёр · Ташкент, Узбекистан",
     "registration": "ИНН: 307 699 304",
     "poweredBy": "Сайт разработан IO Projects",
-    "privacyLink": "Политика конфиденциальности",
-    "importGuide": "Гид по импорту"
+    "privacyLink": "Политика конфиденциальности"
   },
   "cta": {
     "requestQuote": "Запросить цену",

@@ -4,6 +4,7 @@
     "about": "Biz haqimizda",
     "reviews": "Sharhlar",
     "catalog": "Katalog",
+    "importGuide": "Import qoʻllanmasi",
     "contact": "Aloqa",
     "requestQuote": "Narx soʻrash",
     "menu": "Menyu",
@@ -290,8 +291,7 @@
     "privacyNote": "B2B Ulgurji Eksportchi · Toshkent, Oʻzbekiston",
     "registration": "STIR: 307 699 304",
     "poweredBy": "Sayt IO Projects tomonidan ishlab chiqilgan",
-    "privacyLink": "Maxfiylik siyosati",
-    "importGuide": "Import qoʻllanmasi"
+    "privacyLink": "Maxfiylik siyosati"
   },
   "cta": {
     "requestQuote": "Narx soʻrash",

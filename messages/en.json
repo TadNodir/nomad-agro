@@ -4,6 +4,7 @@
     "about": "About",
     "reviews": "Reviews",
     "catalog": "Catalog",
+    "importGuide": "Import Guide",
     "contact": "Contact",
     "requestQuote": "Request a Quote",
     "menu": "Menu",
@@ -290,8 +291,7 @@
     "privacyNote": "B2B Wholesale Exporter · Tashkent, Uzbekistan",
     "registration": "TIN: 307 699 304",
     "poweredBy": "Powered by IO Projects",
-    "privacyLink": "Privacy Policy",
-    "importGuide": "Import guide"
+    "privacyLink": "Privacy Policy"
   },
   "cta": {
     "requestQuote": "Request a Quote",

@@ -41,5 +41,6 @@ export const NAV_LINKS = [
   { href: '/about', key: 'about' },
   { href: '/reviews', key: 'reviews' },
   { href: '/catalog', key: 'catalog' },
+  { href: '/import-guide', key: 'importGuide' },
   { href: '/contacts', key: 'contact' },
 ] as const
